@@ -1,9 +1,9 @@
 # FLClash / Mihomo 订阅 — 免费公共节点
-# 生成时间: 2026-12-06 02:28 (UTC+0000)   节点: 154
+# 生成时间: 2026-12-07 02:42 (UTC+0000)   节点: 166
 # 数据来源: GitHub 上每日更新的公开免费节点库，合并去重后逐个实测：
 #   ① 谷歌 (www.google.com/generate_204) 与 YouTube (www.youtube.com) 都能真打开；
 #   ② 机房实测延迟 ≤ 3000ms，并通过 6 并发压测（成功率≥80%、抖动≤300ms）；节点名里的数字是机房延迟。
-#   其中 60 个是上一版留下的老节点（本轮复测仍然可用，排在最前）
+#   其中 57 个是上一版留下的老节点（本轮复测仍然可用，排在最前）
 # 本文件由 GitHub Actions 自动生成，请勿手工修改
 
 mixed-port: 7890
@@ -61,14 +61,6 @@ dns:
       - "https://1.12.12.12/dns-query"
 proxies:
 -
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  sni: 172.64.68.89
-  tls: true
-  type: http
-  name: 🇺🇸 US-01 · 54ms
--
   password: None
   port: 443
   server: 172.64.68.89
@@ -78,7 +70,18 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-  name: 🇺🇸 US-02 · 58ms
+  name: 🇺🇸 US-01 · 59ms
+-
+  type: vmess
+  network: tcp
+  server: 38.143.66.142
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+  name: 🇺🇸 US-02 · 64ms
 -
   password: "null"
   port: 443
@@ -87,38 +90,60 @@ proxies:
   tls: true
   type: http
   username: "null"
-  name: 🇺🇸 US-03 · 62ms
+  name: 🇺🇸 US-03 · 76ms
 -
-  server: 45.86.51.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  name: 🇺🇸 US-04 · 71ms
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  sni: 172.64.68.89
+  tls: true
+  type: http
+  name: 🇺🇸 US-04 · 94ms
+-
+  type: vless
+  network: ws
+  server: 104.26.13.31
+  port: 8080
+  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
+  servername: ip.sb
+  tls: false
+  ws-opts:
+    headers:
+      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
+    path: /
+  name: 🇺🇸 US-05 · 98ms
+-
+  type: vless
+  network: ws
+  server: www.gov.se
+  port: 8080
+  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
+  servername: www.gov.se
+  tls: false
+  ws-opts:
+    headers:
+      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
+    path: /
+  name: 🇺🇸 US-06 · 107ms
+-
+  type: vless
+  network: ws
+  server: 104.18.109.147
+  port: 2052
+  uuid: c29d39bd-92a4-45db-bb61-56013998617c
+  tls: false
+  ws-opts:
+    headers:
+      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
+    path: "/Telegram-XV2ry2?ed=2048"
+  name: 🇺🇸 US-07 · 107ms
 -
   port: 443
   server: 172.64.69.89
   skip-cert-verify: true
   tls: true
   type: http
-  name: 🇺🇸 US-05 · 74ms
--
-  type: ss
-  server: 108.181.133.138
-  port: 443
-  password: H12pAAJYL
-  cipher: chacha20-ietf-poly1305
-  udp: true
-  tls: false
-  skip-cert-verify: false
-  name: 🇺🇸 US-06 · 90ms
--
-  server: 193.151.163.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  name: 🇺🇸 US-07 · 95ms
+  name: 🇺🇸 US-08 · 108ms
 -
   ip: 172.16.0.2/32
   keepalive: 5
@@ -138,45 +163,21 @@ proxies:
   wnoisecount: 5
   wnoisedelay: 5
   wpayloadsize: 40-90
-  name: 🇨🇦 CA-01 · 98ms
+  name: 🇨🇦 CA-01 · 109ms
 -
-  server: 149.40.57.138
+  server: 169.197.142.68
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  name: 🇺🇸 US-08 · 105ms
+  name: 🇺🇸 US-09 · 132ms
 -
-  type: ss
-  server: 198.98.53.130
-  port: 443
-  password: eDfN7SODQceIOmIAbtJJtK
-  cipher: chacha20-ietf-poly1305
-  udp: true
-  tls: false
-  skip-cert-verify: false
-  name: 🇺🇸 US-09 · 108ms
--
-  cipher: aes-256-gcm
-  password: pKEW8JPByTVTLtM
-  port: 443
-  server: 15.204.247.244
-  type: ss
-  name: 🇺🇸 US-10 · 110ms
--
-  server: 185.230.230.18
-  port: 19999
-  type: ss
   cipher: aes-256-gcm
   password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  name: 🇺🇸 US-11 · 111ms
--
-  cipher: aes-256-gcm
-  password: kDWvXYZoTBcGkC4
-  port: 8882
-  server: 51.222.136.236
+  port: 19999
+  server: 137.184.89.151
   type: ss
-  name: 🇨🇦 CA-02 · 127ms
+  name: 🇺🇸 US-10 · 138ms
 -
   type: vless
   network: ws
@@ -193,305 +194,14 @@ proxies:
     headers:
       Host: idb8onmvbntuyt5t7t6cejfw8vlrb.pages.dev
     path: /vl/9yvcoLdzdOXLUYfH7r5gwJhu1CHrj
-  name: 🇨🇦 CA-03 · 136ms
--
-  server: 38.22.17.129
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  name: 🇺🇸 US-12 · 139ms
--
-  server: 149.40.57.134
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  name: 🇺🇸 US-13 · 151ms
--
-  type: vmess
-  network: tcp
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  udp: true
-  alterId: 0
-  cipher: auto
-  name: 🇨🇦 CA-04 · 154ms
--
-  type: ss
-  server: 108.181.88.2
-  port: 443
-  password: 6yzcGxLalx0T
-  cipher: chacha20-ietf-poly1305
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  name: 🇺🇸 US-14 · 159ms
--
-  type: vmess
-  network: tcp
-  server: 162.251.60.97
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  name: 🇺🇸 US-15 · 159ms
--
-  type: ss
-  server: 67.220.73.247
-  port: 443
-  password: DGjtV63aPW3E
-  cipher: chacha20-ietf-poly1305
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  name: 🇺🇸 US-16 · 162ms
--
-  server: 216.106.178.169
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  name: 🇺🇸 US-17 · 163ms
--
-  type: vless
-  network: ws
-  server: 104.26.13.31
-  port: 8080
-  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
-  servername: ip.sb
-  tls: false
-  ws-opts:
-    headers:
-      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
-    path: /
-  name: 🇺🇸 US-18 · 163ms
--
-  server: 38.121.43.225
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  name: 🇺🇸 US-19 · 164ms
--
-  type: vless
-  network: ws
-  server: www.gov.se
-  port: 8080
-  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
-  servername: www.gov.se
-  tls: false
-  ws-opts:
-    headers:
-      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
-    path: /
-  name: 🇺🇸 US-20 · 165ms
--
-  server: 167.88.63.99
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  name: 🇺🇸 US-21 · 167ms
--
-  type: vless
-  network: ws
-  server: 172.67.74.177
-  port: 2083
-  uuid: bba95b1f-f48c-454b-897b-a6c6bc307df1
-  servername: edge.yzkvm.top
-  tls: true
-  ws-opts:
-    headers:
-      Host: edge.yzkvm.top
-    path: "/fp=chrome"
-  name: 🇺🇸 US-22 · 169ms
--
-  server: 38.128.66.32
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  name: 🇺🇸 US-23 · 172ms
--
-  type: vmess
-  network: tcp
-  server: 172.111.36.123
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  name: 🇺🇸 US-24 · 176ms
--
-  server: 137.184.174.93
-  port: 8080
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  name: 🇨🇦 CA-05 · 177ms
--
-  server: 172.111.36.123
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  name: 🇺🇸 US-25 · 182ms
--
-  server: 193.151.160.9
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  name: 🇺🇸 US-26 · 184ms
--
-  type: vless
-  network: ws
-  server: 104.18.109.147
-  port: 2052
-  uuid: c29d39bd-92a4-45db-bb61-56013998617c
-  tls: false
-  ws-opts:
-    headers:
-      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
-    path: "/Telegram-XV2ry2?ed=2048"
-  name: 🇺🇸 US-27 · 187ms
--
-  server: 38.121.43.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  name: 🇺🇸 US-28 · 189ms
--
-  server: 38.121.43.231
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  name: 🇺🇸 US-29 · 193ms
--
-  type: vmess
-  network: tcp
-  server: 172.111.36.137
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  name: 🇺🇸 US-30 · 195ms
--
-  type: vmess
-  network: tcp
-  server: 162.251.61.46
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  name: 🇺🇸 US-31 · 202ms
--
-  server: 193.151.160.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  name: 🇺🇸 US-32 · 214ms
--
-  server: 38.22.17.219
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  name: 🇺🇸 US-33 · 217ms
--
-  server: 162.251.62.31
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  name: 🇺🇸 US-34 · 220ms
--
-  server: 149.40.57.133
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  name: 🇺🇸 US-35 · 222ms
--
-  type: vmess
-  network: tcp
-  server: 38.91.107.57
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  name: 🇺🇸 US-36 · 222ms
--
-  server: 38.91.107.188
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  name: 🇺🇸 US-37 · 226ms
+  name: 🇨🇦 CA-02 · 139ms
 -
   server: 173.244.56.6
   port: 443
   type: ss
   cipher: aes-128-gcm
   password: shadowsocks
-  name: 🇺🇸 US-38 · 230ms
--
-  type: vmess
-  network: tcp
-  server: 172.111.36.253
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  name: 🇺🇸 US-39 · 239ms
--
-  type: vmess
-  network: tcp
-  server: 172.111.36.126
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  name: 🇺🇸 US-40 · 241ms
--
-  server: 173.244.56.9
-  port: 443
-  type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
-  name: 🇺🇸 US-41 · 248ms
--
-  cipher: aes-256-gcm
-  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  port: 19999
-  server: 137.184.89.151
-  type: ss
-  name: 🇺🇸 US-42 · 286ms
--
-  server: 169.197.142.68
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  name: 🇺🇸 US-43 · 292ms
+  name: 🇺🇸 US-11 · 160ms
 -
   type: vless
   server: 18.144.176.31
@@ -507,18 +217,20 @@ proxies:
   reality-opts:
     public-key: fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o
     short-id: 99d2b87fbd
-  name: 🇺🇸 US-44 · 362ms
+  name: 🇺🇸 US-12 · 171ms
 -
-  type: vmess
-  network: tcp
-  server: 38.143.66.142
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
+  type: vless
+  network: ws
+  server: 172.67.74.177
+  port: 2083
+  uuid: bba95b1f-f48c-454b-897b-a6c6bc307df1
+  servername: edge.yzkvm.top
   tls: true
-  alterId: 0
-  cipher: auto
-  name: 🇺🇸 US-45 · 370ms
+  ws-opts:
+    headers:
+      Host: edge.yzkvm.top
+    path: "/fp=chrome"
+  name: 🇺🇸 US-13 · 181ms
 -
   server: 192.255.149.219
   port: 443
@@ -533,7 +245,32 @@ proxies:
   client-fingerprint: chrome
   network: tcp
   udp: true
-  name: 🇺🇸 US-46 · 388ms
+  name: 🇺🇸 US-14 · 187ms
+-
+  password: "null"
+  port: 9002
+  server: 138.199.35.220
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: "null"
+  name: 🇺🇸 US-15 · 192ms
+-
+  port: 9002
+  server: 138.199.35.212
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+  name: 🇺🇸 US-16 · 194ms
+-
+  port: 9002
+  server: 138.199.35.197
+  skip-cert-verify: true
+  tls: true
+  type: http
+  name: 🇺🇸 US-17 · 195ms
 -
   type: vmess
   network: tcp
@@ -544,7 +281,21 @@ proxies:
   tls: true
   alterId: 0
   cipher: auto
-  name: 🇺🇸 US-47 · 398ms
+  name: 🇺🇸 US-18 · 196ms
+-
+  port: 9002
+  server: 138.199.35.195
+  skip-cert-verify: true
+  tls: true
+  type: http
+  name: 🇺🇸 US-19 · 196ms
+-
+  server: 38.128.66.32
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  name: 🇺🇸 US-20 · 198ms
 -
   password: None
   port: 9002
@@ -553,16 +304,14 @@ proxies:
   tls: true
   type: http
   username: "null"
-  name: 🇺🇸 US-48 · 414ms
+  name: 🇺🇸 US-21 · 199ms
 -
-  port: 9002
-  server: 138.199.35.212
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-  name: 🇺🇸 US-49 · 422ms
+  server: 173.244.56.9
+  port: 443
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+  name: 🇺🇸 US-22 · 202ms
 -
   password: "null"
   port: 9002
@@ -571,30 +320,24 @@ proxies:
   tls: true
   type: http
   username: "null"
-  name: 🇺🇸 US-50 · 423ms
+  name: 🇺🇸 US-23 · 202ms
 -
-  port: 9002
-  server: 138.199.35.197
+  type: ss
+  server: 108.181.88.2
+  port: 443
+  password: 6yzcGxLalx0T
+  cipher: chacha20-ietf-poly1305
+  udp: true
+  tls: false
   skip-cert-verify: true
-  tls: true
-  type: http
-  name: 🇺🇸 US-51 · 433ms
+  name: 🇺🇸 US-24 · 205ms
 -
-  port: 9002
-  server: 138.199.35.195
-  skip-cert-verify: true
-  tls: true
-  type: http
-  name: 🇺🇸 US-52 · 465ms
--
-  password: "null"
-  port: 9002
-  server: 138.199.35.220
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: "null"
-  name: 🇺🇸 US-53 · 468ms
+  server: 216.106.178.169
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  name: 🇺🇸 US-25 · 206ms
 -
   password: "null"
   port: 9002
@@ -604,7 +347,239 @@ proxies:
   tls: true
   type: http
   username: "null"
-  name: 🇺🇸 US-54 · 531ms
+  name: 🇺🇸 US-26 · 209ms
+-
+  server: 172.111.36.123
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  name: 🇺🇸 US-27 · 211ms
+-
+  server: 45.86.51.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  name: 🇺🇸 US-28 · 214ms
+-
+  server: 38.121.43.225
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  name: 🇺🇸 US-29 · 224ms
+-
+  cipher: aes-256-gcm
+  password: pKEW8JPByTVTLtM
+  port: 443
+  server: 15.204.247.244
+  type: ss
+  name: 🇺🇸 US-30 · 225ms
+-
+  server: 38.22.17.219
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  name: 🇺🇸 US-31 · 228ms
+-
+  type: ss
+  server: 67.220.73.247
+  port: 443
+  password: DGjtV63aPW3E
+  cipher: chacha20-ietf-poly1305
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  name: 🇺🇸 US-32 · 234ms
+-
+  server: 193.151.163.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  name: 🇺🇸 US-33 · 235ms
+-
+  server: 185.230.230.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  name: 🇺🇸 US-34 · 238ms
+-
+  server: 38.22.17.129
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  name: 🇺🇸 US-35 · 240ms
+-
+  server: 38.121.43.231
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  name: 🇺🇸 US-36 · 244ms
+-
+  server: 167.88.63.99
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  name: 🇺🇸 US-37 · 249ms
+-
+  type: vmess
+  network: tcp
+  server: 162.251.61.46
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+  name: 🇺🇸 US-38 · 250ms
+-
+  type: ss
+  server: 198.98.53.130
+  port: 443
+  password: eDfN7SODQceIOmIAbtJJtK
+  cipher: chacha20-ietf-poly1305
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  name: 🇺🇸 US-39 · 251ms
+-
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
+  port: 8882
+  server: 51.222.136.236
+  type: ss
+  name: 🇨🇦 CA-03 · 252ms
+-
+  server: 149.40.57.133
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  name: 🇺🇸 US-40 · 254ms
+-
+  type: ss
+  server: 108.181.133.138
+  port: 443
+  password: H12pAAJYL
+  cipher: chacha20-ietf-poly1305
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  name: 🇺🇸 US-41 · 262ms
+-
+  type: vmess
+  network: tcp
+  server: 172.111.36.123
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+  name: 🇺🇸 US-42 · 264ms
+-
+  server: 193.151.160.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  name: 🇺🇸 US-43 · 268ms
+-
+  type: vmess
+  network: tcp
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  udp: true
+  alterId: 0
+  cipher: auto
+  name: 🇨🇦 CA-04 · 274ms
+-
+  type: vmess
+  network: tcp
+  server: 172.111.36.137
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+  name: 🇺🇸 US-44 · 277ms
+-
+  type: vmess
+  network: tcp
+  server: 172.111.36.253
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+  name: 🇺🇸 US-45 · 278ms
+-
+  type: vmess
+  network: tcp
+  server: 172.111.36.126
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+  name: 🇺🇸 US-46 · 285ms
+-
+  server: 149.40.57.138
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  name: 🇺🇸 US-47 · 286ms
+-
+  server: 193.151.160.9
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  name: 🇺🇸 US-48 · 289ms
+-
+  server: 38.91.107.188
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  name: 🇺🇸 US-49 · 301ms
+-
+  server: 149.40.57.134
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  name: 🇺🇸 US-50 · 317ms
+-
+  server: 137.184.174.93
+  port: 8080
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  name: 🇨🇦 CA-05 · 359ms
+-
+  type: vmess
+  network: tcp
+  server: 38.91.107.57
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+  name: 🇺🇸 US-51 · 396ms
 -
   ip: 172.16.0.2/32
   ipv6: "2606:4700:110:8e4e:939b:b987:39aa:c46c/128"
@@ -619,159 +594,85 @@ proxies:
   server: 8.6.112.246
   type: wireguard
   udp: true
-  name: 🇺🇸 US-55 · 1150ms
+  name: 🇺🇸 US-52 · 1069ms
 -
-  name: 🇺🇸 US-56 · 29ms
-  server: 15.204.247.124
-  port: 2375
-  type: ss
-  cipher: aes-256-gcm
-  password: faBAoD54k87UJG7
--
-  name: 🇺🇸 US-57 · 31ms
+  name: 🇺🇸 US-53 · 53ms
   port: 443
   server: 172.64.68.89
   skip-cert-verify: true
   tls: true
   type: http
 -
-  name: 🇺🇸 US-58 · 34ms
-  server: 15.204.246.132
-  port: 7307
-  type: ss
-  cipher: aes-256-gcm
-  password: FoOiGlkAA9yPEGP
--
-  name: 🇺🇸 US-59 · 35ms
-  server: 15.204.233.41
-  port: 8882
-  type: ss
-  cipher: aes-256-gcm
-  password: kDWvXYZoTBcGkC4
--
-  name: 🇺🇸 US-60 · 51ms
+  name: 🇺🇸 US-54 · 58ms
   type: vmess
-  network: tcp
-  server: 67.220.95.3
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  tls: false
-  alterId: 0
-  cipher: aes-128-gcm
--
-  name: 🇺🇸 US-61 · 53ms
-  server: 138.197.89.234
-  port: 28960
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: DZRy4Q3QH0jUGfKFl2jDCZ
--
-  type: hysteria2
-  name: 🇺🇸 US-62 · 61ms
-  server: vps.wannian.fun
-  port: 8444
-  password: "self:x6uDCwbYrdqPUcmotDvuGXOi"
-  udp: true
-  servername: vps.wannian.fun
-  sni: vps.wannian.fun
-  skip-cert-verify: false
--
-  name: 🇺🇸 US-63 · 64ms
   network: ws
-  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
-  port: 8443
-  server: www.wto.org
+  server: v53.emfast.top
+  port: 8881
+  uuid: afb659e0-ffab-471e-b682-696f8c5b3c47
   skip-cert-verify: true
-  sni: jiangjc.pages.dev
-  type: trojan
+  alterId: 0
+  cipher: auto
   ws-opts:
     headers:
-      Host: jiangjc.pages.dev
+      Host: pull.free.video.10010.com
     path: /
 -
-  cipher: aes-256-gcm
-  name: 🇨🇦 CA-06 · 79ms
-  password: zDNVedRFPQexG9v
-  port: 445
-  server: 51.222.141.125
-  type: ss
--
+  alpn:
+    - http/1.1
   client-fingerprint: chrome
-  encryption: none
-  name: 🇨🇦 CA-07 · 93ms
+  name: 🇺🇸 US-55 · 77ms
   network: ws
+  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
   port: 443
+  server: 104.21.79.17
+  skip-cert-verify: false
+  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: "Mozilla/5.0 (Windows NT 5.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.90 Safari/537.36"
+    path: "/tr/xgIpW572ghv1vWk0aW9?ed=2560"
+-
+  name: 🇨🇦 CA-06 · 80ms
+  type: vless
+  network: ws
   server: 162.159.152.4
+  port: 443
+  uuid: f2a73750-3087-48ff-a763-1348c15dce68
   servername: rAyAn-007.mAxImA.DpDnS.OrG
   skip-cert-verify: false
   tls: true
-  type: vless
-  uuid: f2a73750-3087-48ff-a763-1348c15dce68
   ws-opts:
     headers:
       Host: rAyAn-007.mAxImA.DpDnS.OrG
-    path: /
+    path: "/fp=chrome"
 -
-  ip: 172.16.0.2/32
-  ipv6: "2606:4700:110:8e4e:939b:b987:39aa:c46c/128"
-  mtu: 1280
-  name: 🇺🇸 US-64 · 103ms
-  password: "OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo="
-  port: 8742
-  private-key: "OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo="
-  public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
-  reserved:
-    - 0
-    - 0
-    - 0
-  server: 8.6.112.207
-  skip-cert-verify: false
-  tls: false
-  type: wireguard
--
-  name: 🇨🇦 CA-08 · 127ms
-  type: vmess
-  network: tcp
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  tls: false
-  alterId: 0
-  cipher: auto
--
-  name: 🇺🇸 US-65 · 135ms
-  server: 84.20.27.183
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
--
-  name: 🇺🇸 US-66 · 138ms
-  type: vmess
-  network: tcp
-  server: 38.91.107.49
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  tls: false
-  alterId: 0
-  cipher: auto
--
-  name: 🇺🇸 US-67 · 144ms
-  server: 15.204.247.206
-  port: 4444
-  type: ss
-  cipher: aes-256-gcm
-  password: pKEW8JPByTVTLtM
--
-  name: 🇨🇦 CA-09 · 147ms
-  port: 9443
-  server: 198.44.157.19
-  skip-cert-verify: true
+  name: 🇺🇸 US-56 · 85ms
+  type: vless
+  network: ws
+  server: www.visa.com
+  port: 2083
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  servername: v4-77j.pages.dev
   tls: true
-  type: http
+  ws-opts:
+    headers:
+      Host: v4-77j.pages.dev
+    path: "/fp=chrome"
+-
+  name: 🇺🇸 US-57 · 129ms
+  type: vmess
+  network: tcp
+  server: 43.173.67.42
+  port: 47116
+  uuid: fc3347e2-007d-4cad-fe28-3d80672c3ccc
+  skip-cert-verify: true
+  alterId: 0
+  cipher: auto
 -
   type: vless
-  name: 🇺🇸 US-68 · 153ms
+  name: 🇺🇸 US-58 · 129ms
   server: 172.67.74.177
   port: 2083
   uuid: bba95b1f-f48c-454b-897b-a6c6bc307df1
@@ -787,35 +688,78 @@ proxies:
     headers:
       Host: edge.yzkvm.top
 -
-  name: 🇺🇸 US-69 · 153ms
+  client-fingerprint: chrome
+  encryption: none
+  name: 🇨🇦 CA-07 · 137ms
   network: ws
   port: 443
-  server: kozel.cc.cd
-  servername: kozel.cc.cd
+  server: 162.159.152.4
+  servername: rAyAn-007.mAxImA.DpDnS.OrG
+  skip-cert-verify: false
   tls: true
   type: vless
-  uuid: 3b01a777-55e7-49f6-8637-d94ee69607c6
+  uuid: f2a73750-3087-48ff-a763-1348c15dce68
   ws-opts:
     headers:
-      Host: kozel.cc.cd
-    path: "/118.151.222.66=17317fp=chromefp=chrome"
+      Host: rAyAn-007.mAxImA.DpDnS.OrG
+    path: /
 -
-  client-fingerprint: chrome
-  name: 🇺🇸 US-70 · 157ms
-  network: ws
+  type: ss
+  name: 🇺🇸 US-59 · 138ms
+  server: 166.88.186.70
   port: 443
+  password: KGFBLxiBDjaCnq22ZXgQzF
+  cipher: chacha20-ietf-poly1305
+  udp: true
+  tls: false
+  skip-cert-verify: false
+-
+  name: 🇺🇸 US-60 · 148ms
+  type: vless
+  network: ws
   server: kozel.cc.cd
+  port: 443
+  uuid: 3b01a777-55e7-49f6-8637-d94ee69607c6
   servername: kozel.cc.cd
   tls: true
-  type: vless
-  uuid: 3b01a777-55e7-49f6-8637-d94ee69607c6
+  client-fingerprint: chrome
   ws-opts:
     headers:
       Host: kozel.cc.cd
     path: "/118.151.222.66=17317fp=chrome"
 -
+  name: 🇺🇸 US-61 · 152ms
   type: vless
-  name: 🇺🇸 US-71 · 175ms
+  network: ws
+  server: 104.20.0.89
+  port: 2053
+  uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
+  servername: farsnewsir.pages.dev
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: farsnewsir.pages.dev
+    path: /
+-
+  name: 🇺🇸 US-62 · 154ms
+  type: trojan
+  network: ws
+  server: www.wto.org
+  port: 8443
+  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+  skip-cert-verify: true
+  sni: jiangjc.pages.dev
+  ws-opts:
+    headers:
+      Host: jiangjc.pages.dev
+    path: /
+-
+  type: vless
+  name: 🇺🇸 US-63 · 165ms
   server: 104.17.136.102
   port: 2087
   uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
@@ -829,7 +773,244 @@ proxies:
     headers:
       Host: rezanoori4295.pages.dev
 -
-  name: 🇺🇸 US-72 · 179ms
+  name: 🇺🇸 US-64 · 165ms
+  password: AJ02ZEa6nTedX4HpVsdk
+  port: 8444
+  server: 176.122.142.220
+  skip-cert-verify: true
+  sni: www.lovelive-anime.jp
+  tls: false
+  type: hysteria2
+-
+  name: 🇺🇸 US-65 · 172ms
+  port: 9002
+  server: 138.199.35.208
+  skip-cert-verify: true
+  tls: true
+  type: http
+-
+  name: 🇺🇸 US-66 · 178ms
+  type: vless
+  network: ws
+  server: 104.27.109.16
+  port: 443
+  uuid: 67ab86b7-69fb-41bf-8967-290cbd08f0ac
+  servername: jldmwa9cfrug7b03cr1vs.pages.dev
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: jldmwa9cfrug7b03cr1vs.pages.dev
+    path: "/vl/43gYvFJEPmUtPFSZ?ed=2560"
+-
+  name: 🇺🇸 US-67 · 187ms
+  network: ws
+  port: 443
+  server: kozel.cc.cd
+  servername: kozel.cc.cd
+  tls: true
+  type: vless
+  uuid: 3b01a777-55e7-49f6-8637-d94ee69607c6
+  ws-opts:
+    headers:
+      Host: kozel.cc.cd
+    path: "/118.151.222.66=17317fp=chromefp=chrome"
+-
+  name: 🇺🇸 US-68 · 190ms
+  type: vmess
+  network: ws
+  server: 204.28.128.85
+  port: 443
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: avgobeat.org
+    path: /linkvws
+-
+  name: 🇺🇸 US-69 · 196ms
+  port: 9002
+  server: 138.199.35.200
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+-
+  name: 🇺🇸 US-70 · 201ms
+  server: us010.fjolskylduoryggisverndar.com
+  port: 443
+  type: anytls
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+  udp: true
+  sni: us010.fjolskylduoryggisverndar.com
+  skip-cert-verify: true
+-
+  name: 🇺🇸 US-71 · 202ms
+  type: vmess
+  network: tcp
+  server: 169.197.142.22
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  skip-cert-verify: true
+  alterId: 0
+  cipher: auto
+-
+  name: 🇺🇸 US-72 · 212ms
+  server: 15.204.246.108
+  port: 8881
+  type: ss
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
+-
+  name: 🇺🇸 US-73 · 216ms
+  password: 0b396097d052915ef304b40d2bda6a2d
+  port: 8443
+  server: 179.254.94.184
+  skip-cert-verify: true
+  tls: false
+  type: hysteria2
+-
+  name: 🇺🇸 US-74 · 226ms
+  type: vmess
+  network: tcp
+  server: 38.128.66.241
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+-
+  name: 🇺🇸 US-75 · 228ms
+  type: trojan
+  network: ws
+  server: 104.18.35.86
+  port: 2096
+  password: 123456
+  skip-cert-verify: true
+  sni: 321dfbc6.uir-9i6.pages.dev
+  ws-opts:
+    headers:
+      Host: 321dfbc6.uir-9i6.pages.dev
+    path: /
+-
+  cipher: aes-256-gcm
+  name: 🇨🇦 CA-08 · 231ms
+  password: zDNVedRFPQexG9v
+  port: 445
+  server: 51.222.12.127
+  type: ss
+-
+  cipher: aes-256-gcm
+  name: 🇨🇦 CA-09 · 242ms
+  password: zDNVedRFPQexG9v
+  port: 445
+  server: 51.222.141.125
+  type: ss
+-
+  name: 🇺🇸 US-76 · 250ms
+  type: vmess
+  network: tcp
+  server: 38.22.17.251
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+-
+  name: 🇺🇸 US-77 · 257ms
+  type: vmess
+  network: tcp
+  server: 38.22.17.64
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+-
+  alpn:
+    - ""
+  alterId: 0
+  cipher: auto
+  http-opts:
+    method: GET
+    path:
+      - /QQqun-737805443
+  name: 🇺🇸 US-78 · 258ms
+  network: http
+  port: 52080
+  server: 107.174.133.115
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: e7fb8bc6-5e0a-4e64-86cc-eb0ddd7ef4dd
+  xudp: true
+-
+  name: 🇺🇸 US-79 · 266ms
+  type: vmess
+  network: tcp
+  server: 38.91.100.16
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+-
+  name: 🇨🇦 CA-10 · 267ms
+  type: vmess
+  network: tcp
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  tls: false
+  alterId: 0
+  cipher: auto
+-
+  name: 🇺🇸 US-80 · 267ms
+  type: vmess
+  network: tcp
+  server: 38.107.226.5
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+-
+  name: 🇺🇸 US-81 · 267ms
+  type: vmess
+  network: tcp
+  server: 38.22.17.89
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+-
+  name: 🇺🇸 US-82 · 268ms
+  type: vmess
+  network: tcp
+  server: 172.111.38.246
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+-
+  name: 🇺🇸 US-83 · 269ms
   type: vmess
   network: tcp
   server: 38.110.1.246
@@ -839,35 +1020,7 @@ proxies:
   alterId: 0
   cipher: auto
 -
-  name: 🇺🇸 US-73 · 191ms
-  network: ws
-  port: 2083
-  server: www.visa.com
-  servername: v4-77j.pages.dev
-  tls: true
-  type: vless
-  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
-  ws-opts:
-    headers:
-      Host: v4-77j.pages.dev
-    path: "/fp=chrome"
--
-  type: trojan
-  name: 🇨🇦 CA-10 · 208ms
-  server: 104.248.107.186
-  port: 2053
-  password: f426d3c9-fb43-43c0-868b-898dfa451a74
-  udp: true
-  tls: true
-  servername: likejennie.pages.dev
-  sni: likejennie.pages.dev
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /
--
-  name: 🇺🇸 US-74 · 242ms
+  name: 🇺🇸 US-84 · 281ms
   type: vmess
   network: tcp
   server: 84.17.41.2
@@ -877,142 +1030,406 @@ proxies:
   alterId: 0
   cipher: auto
 -
-  name: 🇺🇸 US-75 · 263ms
-  network: ws
-  password: 123456
-  port: 2096
-  server: 104.18.35.86
-  skip-cert-verify: true
-  sni: 321dfbc6.uir-9i6.pages.dev
-  type: trojan
-  ws-opts:
-    headers:
-      Host: 321dfbc6.uir-9i6.pages.dev
-    path: /
--
-  name: 🇺🇸 US-76 · 286ms
-  password: 0632de92-5f0c-495f-abd1-5b8f24805b4e
-  port: 35001
-  server: 104.223.109.230
-  skip-cert-verify: true
-  sni: bing.com
-  type: anytls
-  udp: true
--
-  name: 🇺🇸 US-77 · 318ms
-  server: ra1.us.fastinterbf.com
+  name: 🇺🇸 US-85 · 282ms
+  server: 43.110.53.59
   port: 443
-  type: hysteria2
-  password: Bo9mapZ4CC6Xb4JQyWIWsyoF
-  auth: Bo9mapZ4CC6Xb4JQyWIWsyoF
-  sni: ra1.us.fastinterbf.com
-  skip-cert-verify: true
-  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: amazonskr05
 -
-  name: 🇺🇸 US-78 · 351ms
-  port: 9443
-  server: 38.95.111.226
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
--
-  client-fingerprint: random
-  name: 🇺🇸 US-79 · 373ms
-  network: ws
-  port: 443
-  server: 144.34.171.49
-  servername: vpn.pokertool.site
-  tls: true
-  type: vless
-  uuid: 9e8ad642-c786-489a-b9b1-22379821fce8
-  ws-opts:
-    headers:
-      Host: vpn.pokertool.site
-    path: /ws-70a22f9c78d4cfa9
--
-  name: 🇺🇸 US-80 · 420ms
+  name: 🇺🇸 US-86 · 284ms
   type: vmess
   network: tcp
-  server: 129.146.143.80
-  port: 48111
-  uuid: d4603cc2-e0ee-4651-83f5-1db5b7168177
+  server: 38.91.107.49
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   tls: false
   alterId: 0
   cipher: auto
 -
-  type: vless
-  name: 🇨🇦 CA-11 · 439ms
-  server: saas.sin.fan
-  port: 2053
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  name: 🇺🇸 US-87 · 294ms
+  server: us014.fjolskylduoryggisverndar.com
+  port: 443
+  type: anytls
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   udp: true
+  sni: us014.fjolskylduoryggisverndar.com
+  skip-cert-verify: true
+-
+  name: 🇺🇸 US-88 · 314ms
+  server: 84.20.27.183
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+-
+  name: 🇺🇸 US-89 · 315ms
+  type: vmess
+  network: tcp
+  server: 162.251.62.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
   tls: true
-  servername: vp4.1145678.xyz
-  sni: vp4.1145678.xyz
+  alterId: 0
+  cipher: auto
+-
+  name: 🇺🇸 US-90 · 317ms
+  type: vmess
+  network: tcp
+  server: 38.91.106.182
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+-
+  name: 🇺🇸 US-91 · 326ms
+  type: vmess
+  network: ws
+  server: 104.27.0.1
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    path: /ws
+-
+  name: 🇺🇸 US-92 · 328ms
+  type: vmess
+  network: tcp
+  server: 67.220.74.188
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+-
+  name: 🇺🇸 US-93 · 330ms
+  type: vmess
+  network: tcp
+  server: 162.251.62.42
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+-
+  name: 🇺🇸 US-94 · 331ms
+  type: vmess
+  network: tcp
+  server: 162.251.62.31
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+-
+  name: 🇺🇸 US-95 · 332ms
+  type: vmess
+  network: tcp
+  server: 66.163.125.51
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+-
+  name: 🇺🇸 US-96 · 333ms
+  server: 15.204.246.132
+  port: 7307
+  type: ss
+  cipher: aes-256-gcm
+  password: FoOiGlkAA9yPEGP
+-
+  name: 🇺🇸 US-97 · 337ms
+  type: vmess
+  network: tcp
+  server: 67.220.74.197
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+-
+  name: 🇺🇸 US-98 · 357ms
+  server: 138.199.42.68
+  port: 8080
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+-
+  type: ss
+  name: 🇯🇵 JP-01 · 360ms
+  server: 103.115.18.88
+  port: 443
+  password: 0B3jjobcauNj7T9MQvjvls
+  cipher: chacha20-ietf-poly1305
+  udp: true
+  tls: false
   skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /wenku/comics
-    headers:
-      Host: vp4.1145678.xyz
 -
-  name: 🇺🇸 US-81 · 457ms
-  server: 104.21.87.20
-  port: 2083
-  type: vless
-  uuid: 47525ee4-b128-444a-bcc6-95917b5e2053
+  name: 🇺🇸 US-99 · 386ms
+  type: vmess
+  network: tcp
+  server: 216.106.182.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
   tls: true
-  alpn:
-    - http/1.1
-  servername: cdn.crackerbinam.org
+  alterId: 0
+  cipher: auto
+-
+  type: vless
+  name: 🇯🇵 JP-02 · 415ms
+  server: 23.175.24.78
+  port: 443
+  uuid: a725456f-d38d-40f7-933b-eb477a25731e
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: www.apple.com
+  sni: www.apple.com
+  skip-cert-verify: false
+  client-fingerprint: safari
+  reality-opts:
+    public-key: eVUpB5rJx11qjmAWU64bcWY5Jn0JSpd9UWZTDwpGAlE
+    short-id: 24a3286fe092a0c5
+-
+  type: vless
+  name: 🇯🇵 JP-03 · 417ms
+  server: 38.207.136.179
+  port: 443
+  uuid: aadf7985-9cc4-456b-b8ec-7cdd7d5f11a6
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: www.apple.com
+  sni: www.apple.com
+  skip-cert-verify: false
+  client-fingerprint: safari
+  reality-opts:
+    public-key: qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co
+    short-id: e60808a5876b245d
+-
+  name: 🇺🇸 US-100 · 469ms
+  server: 15.204.233.41
+  port: 8882
+  type: ss
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
+-
+  type: vless
+  name: 🇯🇵 JP-04 · 492ms
+  server: 103.137.215.121
+  port: 443
+  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: www.apple.com
+  sni: www.apple.com
+  skip-cert-verify: false
+  client-fingerprint: safari
+  reality-opts:
+    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
+    short-id: 9de0781494911ff3
+-
+  type: ss
+  name: 🇭🇰 HK-01 · 495ms
+  server: 91.149.236.53
+  port: 443
+  password: OCgJS1e4uikcNpqiu0hcf1
+  cipher: chacha20-ietf-poly1305
+  udp: true
+  tls: false
+  skip-cert-verify: false
+-
+  name: 🇸🇬 SG-01 · 499ms
+  type: vmess
+  network: tcp
+  server: 149.88.23.202
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  udp: true
+  alterId: 0
+  cipher: auto
+-
+  cipher: aes-256-gcm
+  name: 🇸🇬 SG-02 · 517ms
+  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  port: 19999
+  server: 149.88.107.74
+  type: ss
+-
   client-fingerprint: chrome
+  name: 🇺🇸 US-101 · 520ms
+  network: ws
+  password: DEVV-ACON
+  port: 443
+  server: pme.acon-script.store
+  skip-cert-verify: false
+  sni: pme.acon-script.store
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/55.0.2883.87 Safari/537.36"
+    path: /acon-trojan-ws
+-
+  name: 🇸🇬 SG-03 · 525ms
+  type: vmess
+  network: tcp
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  udp: true
+  alterId: 0
+  cipher: auto
+-
+  cipher: aes-256-gcm
+  name: 🇸🇬 SG-04 · 525ms
+  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  port: 19999
+  server: 149.88.106.74
+  type: ss
+-
+  type: vless
+  name: 🇺🇸 US-102 · 530ms
+  server: 154.40.137.87
+  port: 443
+  uuid: 48b0e993-c3a4-4f7e-a771-36c64095fb0e
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: www.apple.com
+  sni: www.apple.com
+  skip-cert-verify: false
+  client-fingerprint: safari
+  reality-opts:
+    public-key: 6f45-R8BVMbqU6BUjTTw-edUuD-Ec3IFVu9jlL-f-ng
+    short-id: 93923204863bd5bd
+-
+  name: 🇰🇷 KR-01 · 572ms
+  type: vmess
+  network: tcp
+  server: 129.154.61.196
+  port: 800
+  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
+  skip-cert-verify: true
+  alterId: 0
+  cipher: auto
+-
+  type: vless
+  name: 🇯🇵 JP-05 · 580ms
+  server: 38.47.96.220
+  port: 11424
+  uuid: 1d16c6e0-1bbe-435b-b661-90043fee999c
+  udp: true
+  tls: true
+  servername: notls.lukongtou.eu.org
+  sni: notls.lukongtou.eu.org
+  skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /connect-a7b2
+    path: Telegram-WangCai2🇨🇳
     headers:
-      Host: cdn.crackerbinam.org
+      Host: notls.lukongtou.eu.org
+-
+  cipher: aes-256-gcm
+  name: 🇸🇬 SG-05 · 602ms
+  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  port: 19999
+  server: 149.88.107.47
+  type: ss
+-
+  name: 🇭🇰 HK-02 · 622ms
+  server: hk002.fjolskylduoryggisverndar.com
+  port: 443
+  type: anytls
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   udp: true
+  sni: hk002.fjolskylduoryggisverndar.com
+  skip-cert-verify: true
 -
-  name: 🇺🇸 US-82 · 474ms
-  server: 172.111.38.72
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
--
-  name: 🇺🇸 US-83 · 497ms
-  server: 38.91.100.39
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
--
-  name: 🇺🇸 US-84 · 540ms
+  name: 🇺🇸 US-103 · 634ms
   server: 23.150.152.38
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 -
-  cipher: aes-256-gcm
-  name: 🇨🇦 CA-12 · 561ms
-  password: zDNVedRFPQexG9v
-  port: 445
-  server: 51.222.12.127
-  type: ss
+  name: 🇸🇬 SG-06 · 670ms
+  server: sg001.fjolskylduoryggisverndar.com
+  port: 443
+  type: anytls
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+  udp: true
+  sni: sg001.fjolskylduoryggisverndar.com
+  skip-cert-verify: true
 -
-  name: 🇺🇸 US-85 · 570ms
+  name: 🇭🇰 HK-03 · 674ms
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.54
+  skip-cert-verify: true
+  sni: vpn-hk-004.fastervpn.world
+  tls: false
+  type: hysteria2
+-
+  type: vless
+  name: 🇺🇸 US-104 · 680ms
+  server: 38.125.120.177
+  port: 443
+  uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: www.apple.com
+  sni: www.apple.com
+  skip-cert-verify: false
+  client-fingerprint: safari
+  reality-opts:
+    public-key: LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8
+    short-id: 472c65f5eb2cec18
+-
+  name: 🇸🇬 SG-07 · 688ms
+  server: 68.183.227.4
+  port: 8080
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+-
+  name: 🇺🇸 US-105 · 690ms
   server: 95.215.201.18
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 -
+  name: 🇺🇸 US-106 · 691ms
+  type: vmess
+  network: tcp
+  server: 162.251.62.44
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+-
   type: vless
-  name: 🇺🇸 US-86 · 632ms
+  name: 🇺🇸 US-107 · 695ms
   server: 104.21.70.21
   port: 8080
   uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
@@ -1027,345 +1444,109 @@ proxies:
     headers:
       Host: xstack.mahanfixe.workers.dev
 -
-  name: 🇺🇸 US-87 · 656ms
-  server: 104.21.62.185
-  port: 443
   type: vless
-  uuid: ec613575-5972-41c9-a50f-9577bcd96ce3
-  tls: true
-  alpn:
-    - http/1.1
-  servername: bb.1111-08.ccwu.cc
-  client-fingerprint: android
-  network: xhttp
-  xhttp-opts:
-    path: /NgInAz8EvgxBHueA9ne8tqLzLX
-    host: bb.1111-08.ccwu.cc
-    mode: auto
-  udp: true
--
-  cipher: aes-256-gcm
-  name: 🇸🇬 SG-01 · 669ms
-  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  port: 19999
-  server: 149.88.107.47
-  type: ss
--
-  name: 🇸🇬 SG-02 · 671ms
-  server: 149.88.106.73
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
--
-  name: 🇸🇬 SG-03 · 674ms
-  server: 68.183.227.4
-  port: 8080
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
--
-  name: 🇸🇬 SG-04 · 692ms
-  type: vmess
-  network: tcp
-  server: 149.88.23.202
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  udp: true
-  alterId: 0
-  cipher: auto
--
-  cipher: aes-256-gcm
-  name: 🇸🇬 SG-05 · 694ms
-  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  port: 19999
-  server: 149.88.107.74
-  type: ss
--
-  cipher: aes-256-gcm
-  name: 🇰🇷 KR-01 · 715ms
-  password: qpowi_vip_tunnel_2026_secure
-  port: 8388
-  server: 211.233.33.228
-  type: ss
--
-  cipher: aes-256-gcm
-  name: 🇸🇬 SG-06 · 728ms
-  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  port: 19999
-  server: 149.88.106.74
-  type: ss
--
-  name: 🇸🇬 SG-07 · 751ms
-  type: vmess
-  network: tcp
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  udp: true
-  alterId: 0
-  cipher: auto
--
-  cipher: aes-256-gcm
-  name: 🇯🇵 JP-01 · 753ms
-  password: 3eOFeNssde7PYYMv
-  port: 80
-  server: 84.247.155.196
-  type: ss
--
-  name: 🇹🇼 TW-01 · 755ms
-  server: xw600.tw.fastinterbf.com
+  name: 🇸🇬 SG-08 · 698ms
+  server: 163.128.98.104
   port: 443
-  type: hysteria2
-  password: APvw2anQUzbMc2SW8xa4dlyC
-  auth: APvw2anQUzbMc2SW8xa4dlyC
-  sni: xw600.tw.fastinterbf.com
-  skip-cert-verify: true
-  udp: true
--
-  name: 🇹🇼 TW-02 · 756ms
-  server: xw1.tw.fastline0927.com
-  port: 443
-  type: vless
-  uuid: 9770c2ad-b14d-4830-87fd-6032331fdab9
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: true
-  reality-opts:
-    public-key: YtwDx6ADPfWS2nZ4rfOyhAviKvPhZH5O2znWd-wW-XY
-    short-id: dabd7ab0701e8e66
-  servername: www.hdtou.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
--
-  auth: YlijfGmWucFyK7CWFSvhzNw9
-  name: 🇹🇼 TW-03 · 762ms
-  password: YlijfGmWucFyK7CWFSvhzNw9
-  port: 443
-  server: sky1.tw.fastline0927.com
-  skip-cert-verify: true
-  sni: sky1.tw.fastline0927.com
-  tls: false
-  type: hysteria2
-  udp: true
--
-  name: 🇹🇼 TW-04 · 764ms
-  server: sky2.tw.fastline0927.com
-  port: 443
-  type: hysteria2
-  password: kmFFq58o-3S3CApfRMdeNjnA
-  auth: kmFFq58o-3S3CApfRMdeNjnA
-  sni: sky2.tw.fastline0927.com
-  skip-cert-verify: true
-  udp: true
--
-  name: 🇹🇼 TW-05 · 779ms
-  server: sky2.tw.fastline0927.com
-  port: 443
-  type: vless
-  uuid: fcfa5730-09b4-4d98-bb4b-86cbe9d73d48
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: true
-  reality-opts:
-    public-key: WbqaGptiDyTNTNIcYaezOCmmSJfli9mWY6hs30t-yz8
-    short-id: dd15c2dcc096ae67
-  servername: www.apple.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
--
-  type: vless
-  name: 🇹🇼 TW-06 · 782ms
-  server: sky1.tw.fastline0927.com
-  port: 443
-  uuid: 6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35
+  uuid: ea4aec36-df85-4369-b8f1-1d8da83ab1c7
   flow: xtls-rprx-vision
   udp: true
   tls: true
   servername: www.apple.com
   sni: www.apple.com
   skip-cert-verify: false
-  client-fingerprint: chrome
+  client-fingerprint: safari
   reality-opts:
-    public-key: QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg
-    short-id: 5524f861c3b5d537
+    public-key: fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs
+    short-id: 147ee475565ba91c
 -
-  type: hysteria2
-  name: 🇹🇼 TW-07 · 784ms
-  server: sky1.tw.fastline0927.com
-  port: 443
-  password: YlijfGmWucFyK7CWFSvhzNw9
-  udp: true
-  servername: sky1.tw.fastline0927.com
-  sni: sky1.tw.fastline0927.com
+  name: 🇹🇼 TW-01 · 701ms
+  password: "exaxgqkKkd0TAMrCxeonWg=="
+  port: 1443
+  server: twmoon1-cdn-route.couldflare-cdn.com
   skip-cert-verify: false
--
-  name: 🇹🇼 TW-08 · 801ms
-  server: xw600.tw.fastinterbf.com
-  port: 443
-  type: vless
-  uuid: f3d6326a-795c-4cd7-bd2a-13ef05ec93a3
+  sni: twmoon1-cdn-route.couldflare-cdn.com
   tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 4OC3KaKmVLLb1opkA9C0HdcATtIJlYy_VQlkCMm0eVc
-    short-id: 7dfc093ffd580612
-  servername: www.apple.com
-  client-fingerprint: chrome
-  network: tcp
+  type: http
   udp: true
+  username: "mrwdfNTD8M79LCukCieldrqZWqs="
 -
-  name: 🇺🇸 US-88 · 821ms
-  type: vless
-  network: ws
-  server: 38.107.236.166
-  port: 8443
-  uuid: 48572af1-d091-457b-a86e-4a457e99927f
-  servername: 3h-unitedstates3.09vpn.com
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  packet-encoding: xudp
-  ws-opts:
-    headers:
-      Host: 3h-unitedstates3.09vpn.com
-    path: /vless/
--
-  cipher: chacha20-ietf-poly1305
-  name: 🇺🇸 US-89 · 828ms
-  password: ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu
-  port: 42878
-  server: 23.230.52.119
+  name: 🇺🇸 US-108 · 725ms
+  server: 172.111.38.72
+  port: 19999
   type: ss
+  cipher: aes-256-gcm
+  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 -
-  name: 🇭🇰 HK-01 · 832ms
-  server: 8.210.92.38
-  port: 443
-  type: vless
-  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA
-    short-id: d78318845237d9a9
-  servername: www.ebay.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
--
-  name: 🇰🇷 KR-02 · 836ms
+  name: 🇸🇬 SG-09 · 742ms
   type: vmess
-  network: ws
-  server: 132.145.80.230
-  port: 80
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
-  udp: true
+  network: tcp
+  server: 149.88.107.51
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
   alterId: 0
   cipher: auto
-  ws-opts:
-    headers:
-      Host: kr02.a0a.xyz
-    path: /cctv13.m3u8
 -
-  name: 🇹🇼 TW-09 · 847ms
-  server: se1.tw.fastline0927.com
-  port: 443
-  type: hysteria2
-  password: VY9hhRzFmJB5-lsWGx7BZwop
-  auth: VY9hhRzFmJB5-lsWGx7BZwop
-  sni: se1.tw.fastline0927.com
-  skip-cert-verify: true
+  name: 🇰🇷 KR-02 · 756ms
+  server: 151.245.106.49
+  port: 2053
+  type: vless
+  uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
+  tls: true
+  reality-opts:
+    public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
+    short-id: c78cf8492031bfb0
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+  network: tcp
   udp: true
 -
+  name: 🇺🇸 US-109 · 762ms
+  server: 38.91.100.39
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+-
+  name: 🇺🇸 US-110 · 768ms
+  server: 138.197.89.234
+  port: 28960
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: DZRy4Q3QH0jUGfKFl2jDCZ
+-
   type: vless
-  name: 🇰🇷 KR-03 · 872ms
-  server: kd1.kr.fastline0927.com
+  name: 🇸🇬 SG-10 · 774ms
+  server: 66.90.116.78
   port: 443
-  uuid: 3904fbb9-6981-4269-9ee3-a05ca187f964
+  uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
   flow: xtls-rprx-vision
   udp: true
   tls: true
-  servername: erp.earsheen.com
-  sni: erp.earsheen.com
+  servername: www.apple.com
+  sni: www.apple.com
   skip-cert-verify: false
-  client-fingerprint: chrome
+  client-fingerprint: safari
   reality-opts:
-    public-key: Xfj9bft2aZL8ZzwehQOpdIQUhSn46141CoEi2P5oG3U
-    short-id: 0a8811f9c2090394
+    public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
+    short-id: e148f71a25c7f167
 -
-  name: 🇹🇼 TW-10 · 877ms
-  server: se1.tw.fastline0927.com
-  port: 443
+  name: 🇺🇸 US-111 · 784ms
   type: vless
-  uuid: 9a5548a6-411f-40b0-884f-546e30771741
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: true
-  reality-opts:
-    public-key: ildWsvggGwooyfw00t-m-sDbYorhHKZ7ZMFfpPHfxnA
-    short-id: 6421c05faa2eddd7
-  servername: www.apple.com
-  client-fingerprint: chrome
   network: tcp
-  udp: true
--
-  auth: UTMHi2CdZDhmWKEeBcdL9r3q
-  name: 🇸🇬 SG-08 · 925ms
-  password: UTMHi2CdZDhmWKEeBcdL9r3q
+  server: 103.246.248.3
   port: 443
-  server: 156.59.254.122
-  skip-cert-verify: true
-  sni: sg.zen.fastline0927.com
-  tls: false
-  type: hysteria2
-  udp: true
--
-  name: 🇰🇷 KR-04 · 927ms
-  server: se1.kr.fastline0927.com
-  port: 443
-  type: hysteria2
-  password: N9kW-AdFjlHU9gmKKqGa0bxN
-  auth: N9kW-AdFjlHU9gmKKqGa0bxN
-  sni: se1.kr.fastline0927.com
-  skip-cert-verify: true
-  udp: true
--
-  name: 🇰🇷 KR-05 · 936ms
-  server: se1.kr.fastline0927.com
-  port: 443
-  type: vless
-  uuid: 4f2a8d29-99ad-4775-a7a5-10f56a70414b
+  uuid: 2268adb8-613b-42ec-85d4-abc53051517b
+  servername: pl.slopworks.co.uk
+  skip-cert-verify: false
   tls: true
+  udp: true
   tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: true
-  reality-opts:
-    public-key: hEQvdFmBWO9brCiQRp9qxS493ak_AxvUiAbThukwY1M
-    short-id: eae565feb749662c
-  servername: www.apple.com
   client-fingerprint: chrome
-  network: tcp
-  udp: true
 -
-  auth: LYJ3SvPxkqdHy1HvgeJcPfFU
-  name: 🇰🇷 KR-06 · 938ms
-  password: LYJ3SvPxkqdHy1HvgeJcPfFU
-  port: 443
-  server: kd1.kr.fastline0927.com
-  skip-cert-verify: true
-  sni: kd1.kr.fastline0927.com
-  tls: false
-  type: hysteria2
-  udp: true
--
-  name: 🇺🇸 US-90 · 968ms
+  name: 🇺🇸 US-112 · 821ms
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
@@ -1374,21 +1555,145 @@ proxies:
   type: trojan
   udp: true
 -
-  name: 🇹🇼 TW-11 · 1003ms
+  name: 🇸🇬 SG-11 · 834ms
+  server: 149.88.106.73
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+-
+  name: 🇨🇦 CA-11 · 849ms
+  type: vless
   network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: zhilegelian444.bpca2026.top
-  skip-cert-verify: true
-  sni: zhilegelian444.bpca2026.top
-  type: trojan
+  server: 188.114.97.6
+  port: 2087
+  uuid: 50414e45-4c5f-5a45-5553-6f51879c0594
+  servername: levikoconfig.levikogjgfdd.ir
+  skip-cert-verify: false
+  tls: true
   udp: true
+  tfo: false
+  client-fingerprint: chrome
   ws-opts:
     headers:
-      Host: zhilegelian444.bpca2026.top
-    path: /images
+      Host: levikoconfig.levikogjgfdd.ir
+    path: "/fp=chrome"
 -
-  name: 🇯🇵 JP-02 · 1080ms
+  cipher: chacha20-ietf-poly1305
+  name: 🇺🇸 US-113 · 859ms
+  password: ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu
+  port: 42878
+  server: 23.230.52.119
+  type: ss
+-
+  name: 🇺🇸 US-114 · 860ms
+  type: vmess
+  network: ws
+  server: 192.9.250.241
+  port: 443
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: avgobeat.org
+    path: /linkvws
+-
+  name: 🇺🇸 US-115 · 894ms
+  type: vless
+  network: ws
+  server: 104.24.154.5
+  port: 8443
+  uuid: bc591bd5-3fc9-9f3e-b194-939100000004
+  servername: flow-turbo-727.deloy10120.workers.dev
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: flow-turbo-727.deloy10120.workers.dev
+-
+  type: trojan
+  name: 🇺🇸 US-116 · 903ms
+  server: sclass-c2.catcat321.com
+  port: 20003
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  udp: true
+  tls: true
+  servername: hk.catxstar.com
+  sni: hk.catxstar.com
+  skip-cert-verify: false
+-
+  name: 🇯🇵 JP-06 · 927ms
+  password: EGJDy5Kg
+  port: 42000
+  server: 103.248.150.50
+  skip-cert-verify: true
+  type: socks5
+  username: paZFN3JA
+-
+  name: 🇺🇸 US-117 · 945ms
+  type: vless
+  network: ws
+  server: 104.17.145.145
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  servername: site.check-looks.space
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: site.check-looks.space
+-
+  name: 🇨🇦 CA-12 · 969ms
+  type: vless
+  network: ws
+  server: 162.159.152.118
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  servername: site.check-looks.space
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: site.check-looks.space
+    path: /
+-
+  name: 🇭🇰 HK-04 · 1026ms
+  password: pLBgZ2mOWDopvTI6CUWu5ZkI
+  port: 31003
+  server: 2.26.204.46
+  skip-cert-verify: true
+  type: socks5
+  username: socks
+-
+  name: 🇺🇸 US-118 · 1038ms
+  type: vless
+  network: ws
+  server: 8.6.112.0
+  port: 443
+  uuid: 2e52995e-daf9-55cf-8040-117616f60ef5
+  servername: pl1.v2less.site
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  ws-opts:
+    headers:
+      Host: pl1.v2less.site
+    path: /vless
+-
+  name: 🇯🇵 JP-07 · 1046ms
   password: J5rM2xL9
   port: 42000
   server: 103.248.150.238
@@ -1396,28 +1701,34 @@ proxies:
   type: socks5
   username: tB4vN7qP
 -
-  name: 🇭🇰 HK-02 · 1087ms
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 2096
-  server: 23.147.232.7
-  skip-cert-verify: true
-  sni: hkk-2-8hhh.ccc3cosmo.top
-  type: trojan
+  ip: 172.16.0.2/32
+  keepalive: 5
+  mtu: 1280
+  name: 🇨🇦 CA-13 · 1061ms
+  persistent-keepalive: 5
+  port: 2408
+  private-key: "iP43+YO4O28eA8W6YRhSasNI0fggDS6efGoSL4AAIU4="
+  public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+  reserved:
+    - 213
+    - 69
+    - 137
+  server: 162.159.192.3
+  type: wireguard
   udp: true
-  ws-opts:
-    headers:
-      Host: hkk-2-8hhh.ccc3cosmo.top
-    path: /images
+  wnoise: quic
+  wnoisecount: 5
+  wnoisedelay: 5
+  wpayloadsize: 40-90
 -
-  name: 🇯🇵 JP-03 · 1136ms
-  server: jpa.123069.xyz
-  port: 53758
-  type: ss
-  cipher: aes-128-gcm
-  password: Bwlqh7GcFB
+  name: 🇸🇬 SG-12 · 1092ms
+  port: 443
+  server: 154.26.139.24
+  skip-cert-verify: true
+  tls: true
+  type: http
 -
-  name: 🇭🇰 HK-03 · 1149ms
+  name: 🇭🇰 HK-05 · 1101ms
   server: 156.245.232.239
   port: 35043
   type: vmess
@@ -1430,103 +1741,49 @@ proxies:
   ws-opts:
     path: /
 -
-  name: 🇺🇸 US-91 · 1178ms
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  name: 🇭🇰 HK-06 · 1199ms
+  server: signal.lovehk.xyz
   port: 443
-  server: 141.98.41.28
-  skip-cert-verify: true
-  sni: hkk-2-8hhh.ccc3cosmo.top
-  type: trojan
+  type: anytls
+  password: b7258092-f3c8-4e60-84a0-4277f8f50141
   udp: true
-  ws-opts:
-    headers:
-      Host: hkk-2-8hhh.ccc3cosmo.top
-    path: /images
--
-  name: 🇭🇰 HK-04 · 1341ms
-  password: pLBgZ2mOWDopvTI6CUWu5ZkI
-  port: 31003
-  server: 2.26.204.46
+  sni: signal.lovehk.xyz
   skip-cert-verify: true
-  type: socks5
-  username: socks
 -
-  name: 🇭🇰 HK-05 · 1363ms
-  server: 103.103.245.195
-  port: 443
+  name: 🇺🇸 US-119 · 1274ms
   type: vless
-  uuid: 0f5e46f5-195b-4c70-b04d-b2471d715d9b
+  network: ws
+  server: 170.114.52.2
+  port: 443
+  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
+  servername: matrix.phonicsindia.mobi
+  skip-cert-verify: false
   tls: true
+  udp: true
   tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: true
-  reality-opts:
-    public-key: Nt_InxIol1BtTXG8wLPCwITwkLJmNGCguzhp8H6omm0
-    short-id: f31ed813a822380e
-  servername: www.vollcloud.com
   client-fingerprint: chrome
-  network: tcp
-  udp: true
--
-  name: 🇨🇦 CA-13 · 1499ms
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 23.227.38.99
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-  udp: true
   ws-opts:
     headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
+      Host: matrix.phonicsindia.mobi
+    path: /
 -
-  client-fingerprint: chrome
-  name: 🇺🇸 US-92 · 1505ms
+  name: 🇺🇸 US-120 · 1294ms
+  type: vmess
   network: ws
-  port: 443
-  server: cdn.plumstatic.com
-  servername: cdn.plumstatic.com
+  server: 141.193.213.21
+  port: 8443
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  skip-cert-verify: true
   tls: true
-  type: vless
-  uuid: c9c0a897-3a9a-461d-9185-50654ed88180
+  alterId: 0
+  cipher: auto
   ws-opts:
     headers:
-      Host: cdn.plumstatic.com
-    path: /ws
--
-  name: 🇸🇬 SG-09 · 1539ms
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 206.189.151.133
-  skip-cert-verify: true
-  sni: hkk-2-8hhh.ccc3cosmo.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: hkk-2-8hhh.ccc3cosmo.top
-    path: /images
--
-  name: 🇺🇸 US-93 · 1548ms
-  server: 44.240.99.186
-  port: 443
-  type: trojan
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  sni: 44-ml-2.ccc4vortex.top
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: 44-ml-2.ccc4vortex.top
-  udp: true
+      Host: matrix.phonicsindia.mobi
+    path: /
 -
   type: hysteria
-  name: 🇺🇸 US-94 · 1566ms
+  name: 🇺🇸 US-121 · 1313ms
   server: 38.6.222.131
   port: 11008
   password: dongtaiwang.com
@@ -1540,120 +1797,17 @@ proxies:
   down: 55
   auth-str: dongtaiwang.com
 -
-  name: 🇸🇬 SG-10 · 1568ms
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 165.245.181.78
-  skip-cert-verify: true
-  sni: hkk-2-8hhh.ccc3cosmo.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: hkk-2-8hhh.ccc3cosmo.top
-    path: /images
--
-  type: hysteria
-  name: 🇺🇸 US-95 · 1568ms
-  server: 38.6.222.132
-  port: 11008
-  password: dongtaiwang.com
-  tls: true
-  servername: bing.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-    - h3
-  up: 11
-  down: 55
-  auth-str: dongtaiwang.com
--
-  name: 🇺🇸 US-96 · 1584ms
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 3456f1.cloudflare.182682.xyz
-  skip-cert-verify: true
-  sni: 44-ml-2.ccc4vortex.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: 44-ml-2.ccc4vortex.top
-    path: /images
--
-  name: 🇺🇸 US-97 · 1587ms
-  server: 104.156.154.202
-  port: 443
-  type: trojan
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  sni: 44-ml-2.ccc4vortex.top
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: 44-ml-2.ccc4vortex.top
-  udp: true
--
-  type: vless
-  name: 🇸🇬 SG-11 · 1590ms
-  server: 46.250.231.61
-  port: 443
-  uuid: 0c492b73-98de-4ad2-bbe9-eb25661d17ac
-  udp: true
-  tls: true
-  servername: byyzz.pages.dev
-  sni: byyzz.pages.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: "/?proxyip=proxyip.oracle.cmliussss.net"
-    headers:
-      Host: byyzz.pages.dev
--
-  type: vless
-  name: 🇺🇸 US-98 · 1662ms
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 75af387f-99c5-47a8-9f1b-1eb9703a5707
-  udp: true
-  tls: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /pro
-    headers:
-      Host: d3ovxdam53bl8f.cloudfront.net
--
-  name: 🇭🇰 HK-06 · 1689ms
-  server: ibsdsf.df6h451rh.xin
+  name: 🇭🇰 HK-07 · 1380ms
+  server: im.lovehk.xyz
   port: 443
   type: anytls
-  password: 2902c46c8493
-  client-fingerprint: chrome
+  password: 760fee73-e5fa-49ee-8609-a931498e8c25
   udp: true
-  sni: docs.microsoft.com
+  sni: im.lovehk.xyz
   skip-cert-verify: true
--
-  name: 🇹🇼 TW-12 · 1843ms
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 85.237.207.141
-  skip-cert-verify: true
-  sni: 44-ml-2.ccc4vortex.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: 44-ml-2.ccc4vortex.top
-    path: /images
 -
   type: hysteria
-  name: 🇺🇸 US-99 · 1951ms
+  name: 🇺🇸 US-122 · 1527ms
   server: 137.175.82.41
   port: 20022
   password: dongtaiwang.com
@@ -1668,7 +1822,7 @@ proxies:
   auth-str: dongtaiwang.com
 -
   type: hysteria
-  name: 🇺🇸 US-100 · 2095ms
+  name: 🇺🇸 US-123 · 1742ms
   server: 137.175.82.42
   port: 20022
   password: dongtaiwang.com
@@ -1682,45 +1836,17 @@ proxies:
   down: 20
   auth-str: dongtaiwang.com
 -
-  name: 🇸🇬 SG-12 · 2168ms
-  server: 43.174.195.1
-  port: 443
-  type: trojan
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  sni: 44-ml-2.ccc4vortex.top
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: 44-ml-2.ccc4vortex.top
-  udp: true
--
-  cipher: aes-256-gcm
-  name: 🇨🇦 CA-14 · 2283ms
-  password: kDWvXYZoTBcGkC4
-  port: 8882
-  server: 51.79.49.116
-  type: ss
--
-  alpn:
-    - h3
-  client-fingerprint: chrome
-  encryption: none
-  name: 🇺🇸 US-101 · 2325ms
-  network: xhttp
-  port: 443
-  server: ccc.88-02.kdns.fr
-  servername: ccc.88-02.kdns.fr
-  tls: true
+  name: 🇺🇸 US-124 · 1845ms
   type: vless
-  udp: true
-  uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
-  xhttp-opts:
-    host: ccc.88-02.kdns.fr
-    mode: auto
-    path: /nD2OP0o6gTVDnxlb
-  xudp: true
+  network: ws
+  server: 8.6.112.86
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  tls: false
+  ws-opts:
+    headers:
+      Host: free.nadun.store
+    path: /
 proxy-groups:
 -
   name: 🚀 节点选择
@@ -1736,160 +1862,172 @@ proxy-groups:
     - 🇰🇷 韩国
     - 🌍 其他
     - 🎯 全球直连
-    - 🇺🇸 US-01 · 54ms
-    - 🇺🇸 US-02 · 58ms
-    - 🇺🇸 US-03 · 62ms
-    - 🇺🇸 US-04 · 71ms
-    - 🇺🇸 US-05 · 74ms
-    - 🇺🇸 US-06 · 90ms
-    - 🇺🇸 US-07 · 95ms
-    - 🇨🇦 CA-01 · 98ms
-    - 🇺🇸 US-08 · 105ms
-    - 🇺🇸 US-09 · 108ms
-    - 🇺🇸 US-10 · 110ms
-    - 🇺🇸 US-11 · 111ms
-    - 🇨🇦 CA-02 · 127ms
-    - 🇨🇦 CA-03 · 136ms
-    - 🇺🇸 US-12 · 139ms
-    - 🇺🇸 US-13 · 151ms
-    - 🇨🇦 CA-04 · 154ms
-    - 🇺🇸 US-14 · 159ms
-    - 🇺🇸 US-15 · 159ms
-    - 🇺🇸 US-16 · 162ms
-    - 🇺🇸 US-17 · 163ms
-    - 🇺🇸 US-18 · 163ms
-    - 🇺🇸 US-19 · 164ms
-    - 🇺🇸 US-20 · 165ms
-    - 🇺🇸 US-21 · 167ms
-    - 🇺🇸 US-22 · 169ms
-    - 🇺🇸 US-23 · 172ms
-    - 🇺🇸 US-24 · 176ms
-    - 🇨🇦 CA-05 · 177ms
-    - 🇺🇸 US-25 · 182ms
-    - 🇺🇸 US-26 · 184ms
-    - 🇺🇸 US-27 · 187ms
-    - 🇺🇸 US-28 · 189ms
-    - 🇺🇸 US-29 · 193ms
-    - 🇺🇸 US-30 · 195ms
-    - 🇺🇸 US-31 · 202ms
-    - 🇺🇸 US-32 · 214ms
-    - 🇺🇸 US-33 · 217ms
-    - 🇺🇸 US-34 · 220ms
-    - 🇺🇸 US-35 · 222ms
-    - 🇺🇸 US-36 · 222ms
-    - 🇺🇸 US-37 · 226ms
-    - 🇺🇸 US-38 · 230ms
-    - 🇺🇸 US-39 · 239ms
-    - 🇺🇸 US-40 · 241ms
-    - 🇺🇸 US-41 · 248ms
-    - 🇺🇸 US-42 · 286ms
-    - 🇺🇸 US-43 · 292ms
-    - 🇺🇸 US-44 · 362ms
-    - 🇺🇸 US-45 · 370ms
-    - 🇺🇸 US-46 · 388ms
-    - 🇺🇸 US-47 · 398ms
-    - 🇺🇸 US-48 · 414ms
-    - 🇺🇸 US-49 · 422ms
-    - 🇺🇸 US-50 · 423ms
-    - 🇺🇸 US-51 · 433ms
-    - 🇺🇸 US-52 · 465ms
-    - 🇺🇸 US-53 · 468ms
-    - 🇺🇸 US-54 · 531ms
-    - 🇺🇸 US-55 · 1150ms
-    - 🇺🇸 US-56 · 29ms
-    - 🇺🇸 US-57 · 31ms
-    - 🇺🇸 US-58 · 34ms
-    - 🇺🇸 US-59 · 35ms
-    - 🇺🇸 US-60 · 51ms
-    - 🇺🇸 US-61 · 53ms
-    - 🇺🇸 US-62 · 61ms
-    - 🇺🇸 US-63 · 64ms
-    - 🇨🇦 CA-06 · 79ms
-    - 🇨🇦 CA-07 · 93ms
-    - 🇺🇸 US-64 · 103ms
-    - 🇨🇦 CA-08 · 127ms
-    - 🇺🇸 US-65 · 135ms
-    - 🇺🇸 US-66 · 138ms
-    - 🇺🇸 US-67 · 144ms
-    - 🇨🇦 CA-09 · 147ms
-    - 🇺🇸 US-68 · 153ms
-    - 🇺🇸 US-69 · 153ms
-    - 🇺🇸 US-70 · 157ms
-    - 🇺🇸 US-71 · 175ms
-    - 🇺🇸 US-72 · 179ms
-    - 🇺🇸 US-73 · 191ms
-    - 🇨🇦 CA-10 · 208ms
-    - 🇺🇸 US-74 · 242ms
-    - 🇺🇸 US-75 · 263ms
-    - 🇺🇸 US-76 · 286ms
-    - 🇺🇸 US-77 · 318ms
-    - 🇺🇸 US-78 · 351ms
-    - 🇺🇸 US-79 · 373ms
-    - 🇺🇸 US-80 · 420ms
-    - 🇨🇦 CA-11 · 439ms
-    - 🇺🇸 US-81 · 457ms
-    - 🇺🇸 US-82 · 474ms
-    - 🇺🇸 US-83 · 497ms
-    - 🇺🇸 US-84 · 540ms
-    - 🇨🇦 CA-12 · 561ms
-    - 🇺🇸 US-85 · 570ms
-    - 🇺🇸 US-86 · 632ms
-    - 🇺🇸 US-87 · 656ms
-    - 🇸🇬 SG-01 · 669ms
-    - 🇸🇬 SG-02 · 671ms
-    - 🇸🇬 SG-03 · 674ms
-    - 🇸🇬 SG-04 · 692ms
-    - 🇸🇬 SG-05 · 694ms
-    - 🇰🇷 KR-01 · 715ms
-    - 🇸🇬 SG-06 · 728ms
-    - 🇸🇬 SG-07 · 751ms
-    - 🇯🇵 JP-01 · 753ms
-    - 🇹🇼 TW-01 · 755ms
-    - 🇹🇼 TW-02 · 756ms
-    - 🇹🇼 TW-03 · 762ms
-    - 🇹🇼 TW-04 · 764ms
-    - 🇹🇼 TW-05 · 779ms
-    - 🇹🇼 TW-06 · 782ms
-    - 🇹🇼 TW-07 · 784ms
-    - 🇹🇼 TW-08 · 801ms
-    - 🇺🇸 US-88 · 821ms
-    - 🇺🇸 US-89 · 828ms
-    - 🇭🇰 HK-01 · 832ms
-    - 🇰🇷 KR-02 · 836ms
-    - 🇹🇼 TW-09 · 847ms
-    - 🇰🇷 KR-03 · 872ms
-    - 🇹🇼 TW-10 · 877ms
-    - 🇸🇬 SG-08 · 925ms
-    - 🇰🇷 KR-04 · 927ms
-    - 🇰🇷 KR-05 · 936ms
-    - 🇰🇷 KR-06 · 938ms
-    - 🇺🇸 US-90 · 968ms
-    - 🇹🇼 TW-11 · 1003ms
-    - 🇯🇵 JP-02 · 1080ms
-    - 🇭🇰 HK-02 · 1087ms
-    - 🇯🇵 JP-03 · 1136ms
-    - 🇭🇰 HK-03 · 1149ms
-    - 🇺🇸 US-91 · 1178ms
-    - 🇭🇰 HK-04 · 1341ms
-    - 🇭🇰 HK-05 · 1363ms
-    - 🇨🇦 CA-13 · 1499ms
-    - 🇺🇸 US-92 · 1505ms
-    - 🇸🇬 SG-09 · 1539ms
-    - 🇺🇸 US-93 · 1548ms
-    - 🇺🇸 US-94 · 1566ms
-    - 🇸🇬 SG-10 · 1568ms
-    - 🇺🇸 US-95 · 1568ms
-    - 🇺🇸 US-96 · 1584ms
-    - 🇺🇸 US-97 · 1587ms
-    - 🇸🇬 SG-11 · 1590ms
-    - 🇺🇸 US-98 · 1662ms
-    - 🇭🇰 HK-06 · 1689ms
-    - 🇹🇼 TW-12 · 1843ms
-    - 🇺🇸 US-99 · 1951ms
-    - 🇺🇸 US-100 · 2095ms
-    - 🇸🇬 SG-12 · 2168ms
-    - 🇨🇦 CA-14 · 2283ms
-    - 🇺🇸 US-101 · 2325ms
+    - 🇺🇸 US-01 · 59ms
+    - 🇺🇸 US-02 · 64ms
+    - 🇺🇸 US-03 · 76ms
+    - 🇺🇸 US-04 · 94ms
+    - 🇺🇸 US-05 · 98ms
+    - 🇺🇸 US-06 · 107ms
+    - 🇺🇸 US-07 · 107ms
+    - 🇺🇸 US-08 · 108ms
+    - 🇨🇦 CA-01 · 109ms
+    - 🇺🇸 US-09 · 132ms
+    - 🇺🇸 US-10 · 138ms
+    - 🇨🇦 CA-02 · 139ms
+    - 🇺🇸 US-11 · 160ms
+    - 🇺🇸 US-12 · 171ms
+    - 🇺🇸 US-13 · 181ms
+    - 🇺🇸 US-14 · 187ms
+    - 🇺🇸 US-15 · 192ms
+    - 🇺🇸 US-16 · 194ms
+    - 🇺🇸 US-17 · 195ms
+    - 🇺🇸 US-18 · 196ms
+    - 🇺🇸 US-19 · 196ms
+    - 🇺🇸 US-20 · 198ms
+    - 🇺🇸 US-21 · 199ms
+    - 🇺🇸 US-22 · 202ms
+    - 🇺🇸 US-23 · 202ms
+    - 🇺🇸 US-24 · 205ms
+    - 🇺🇸 US-25 · 206ms
+    - 🇺🇸 US-26 · 209ms
+    - 🇺🇸 US-27 · 211ms
+    - 🇺🇸 US-28 · 214ms
+    - 🇺🇸 US-29 · 224ms
+    - 🇺🇸 US-30 · 225ms
+    - 🇺🇸 US-31 · 228ms
+    - 🇺🇸 US-32 · 234ms
+    - 🇺🇸 US-33 · 235ms
+    - 🇺🇸 US-34 · 238ms
+    - 🇺🇸 US-35 · 240ms
+    - 🇺🇸 US-36 · 244ms
+    - 🇺🇸 US-37 · 249ms
+    - 🇺🇸 US-38 · 250ms
+    - 🇺🇸 US-39 · 251ms
+    - 🇨🇦 CA-03 · 252ms
+    - 🇺🇸 US-40 · 254ms
+    - 🇺🇸 US-41 · 262ms
+    - 🇺🇸 US-42 · 264ms
+    - 🇺🇸 US-43 · 268ms
+    - 🇨🇦 CA-04 · 274ms
+    - 🇺🇸 US-44 · 277ms
+    - 🇺🇸 US-45 · 278ms
+    - 🇺🇸 US-46 · 285ms
+    - 🇺🇸 US-47 · 286ms
+    - 🇺🇸 US-48 · 289ms
+    - 🇺🇸 US-49 · 301ms
+    - 🇺🇸 US-50 · 317ms
+    - 🇨🇦 CA-05 · 359ms
+    - 🇺🇸 US-51 · 396ms
+    - 🇺🇸 US-52 · 1069ms
+    - 🇺🇸 US-53 · 53ms
+    - 🇺🇸 US-54 · 58ms
+    - 🇺🇸 US-55 · 77ms
+    - 🇨🇦 CA-06 · 80ms
+    - 🇺🇸 US-56 · 85ms
+    - 🇺🇸 US-57 · 129ms
+    - 🇺🇸 US-58 · 129ms
+    - 🇨🇦 CA-07 · 137ms
+    - 🇺🇸 US-59 · 138ms
+    - 🇺🇸 US-60 · 148ms
+    - 🇺🇸 US-61 · 152ms
+    - 🇺🇸 US-62 · 154ms
+    - 🇺🇸 US-63 · 165ms
+    - 🇺🇸 US-64 · 165ms
+    - 🇺🇸 US-65 · 172ms
+    - 🇺🇸 US-66 · 178ms
+    - 🇺🇸 US-67 · 187ms
+    - 🇺🇸 US-68 · 190ms
+    - 🇺🇸 US-69 · 196ms
+    - 🇺🇸 US-70 · 201ms
+    - 🇺🇸 US-71 · 202ms
+    - 🇺🇸 US-72 · 212ms
+    - 🇺🇸 US-73 · 216ms
+    - 🇺🇸 US-74 · 226ms
+    - 🇺🇸 US-75 · 228ms
+    - 🇨🇦 CA-08 · 231ms
+    - 🇨🇦 CA-09 · 242ms
+    - 🇺🇸 US-76 · 250ms
+    - 🇺🇸 US-77 · 257ms
+    - 🇺🇸 US-78 · 258ms
+    - 🇺🇸 US-79 · 266ms
+    - 🇨🇦 CA-10 · 267ms
+    - 🇺🇸 US-80 · 267ms
+    - 🇺🇸 US-81 · 267ms
+    - 🇺🇸 US-82 · 268ms
+    - 🇺🇸 US-83 · 269ms
+    - 🇺🇸 US-84 · 281ms
+    - 🇺🇸 US-85 · 282ms
+    - 🇺🇸 US-86 · 284ms
+    - 🇺🇸 US-87 · 294ms
+    - 🇺🇸 US-88 · 314ms
+    - 🇺🇸 US-89 · 315ms
+    - 🇺🇸 US-90 · 317ms
+    - 🇺🇸 US-91 · 326ms
+    - 🇺🇸 US-92 · 328ms
+    - 🇺🇸 US-93 · 330ms
+    - 🇺🇸 US-94 · 331ms
+    - 🇺🇸 US-95 · 332ms
+    - 🇺🇸 US-96 · 333ms
+    - 🇺🇸 US-97 · 337ms
+    - 🇺🇸 US-98 · 357ms
+    - 🇯🇵 JP-01 · 360ms
+    - 🇺🇸 US-99 · 386ms
+    - 🇯🇵 JP-02 · 415ms
+    - 🇯🇵 JP-03 · 417ms
+    - 🇺🇸 US-100 · 469ms
+    - 🇯🇵 JP-04 · 492ms
+    - 🇭🇰 HK-01 · 495ms
+    - 🇸🇬 SG-01 · 499ms
+    - 🇸🇬 SG-02 · 517ms
+    - 🇺🇸 US-101 · 520ms
+    - 🇸🇬 SG-03 · 525ms
+    - 🇸🇬 SG-04 · 525ms
+    - 🇺🇸 US-102 · 530ms
+    - 🇰🇷 KR-01 · 572ms
+    - 🇯🇵 JP-05 · 580ms
+    - 🇸🇬 SG-05 · 602ms
+    - 🇭🇰 HK-02 · 622ms
+    - 🇺🇸 US-103 · 634ms
+    - 🇸🇬 SG-06 · 670ms
+    - 🇭🇰 HK-03 · 674ms
+    - 🇺🇸 US-104 · 680ms
+    - 🇸🇬 SG-07 · 688ms
+    - 🇺🇸 US-105 · 690ms
+    - 🇺🇸 US-106 · 691ms
+    - 🇺🇸 US-107 · 695ms
+    - 🇸🇬 SG-08 · 698ms
+    - 🇹🇼 TW-01 · 701ms
+    - 🇺🇸 US-108 · 725ms
+    - 🇸🇬 SG-09 · 742ms
+    - 🇰🇷 KR-02 · 756ms
+    - 🇺🇸 US-109 · 762ms
+    - 🇺🇸 US-110 · 768ms
+    - 🇸🇬 SG-10 · 774ms
+    - 🇺🇸 US-111 · 784ms
+    - 🇺🇸 US-112 · 821ms
+    - 🇸🇬 SG-11 · 834ms
+    - 🇨🇦 CA-11 · 849ms
+    - 🇺🇸 US-113 · 859ms
+    - 🇺🇸 US-114 · 860ms
+    - 🇺🇸 US-115 · 894ms
+    - 🇺🇸 US-116 · 903ms
+    - 🇯🇵 JP-06 · 927ms
+    - 🇺🇸 US-117 · 945ms
+    - 🇨🇦 CA-12 · 969ms
+    - 🇭🇰 HK-04 · 1026ms
+    - 🇺🇸 US-118 · 1038ms
+    - 🇯🇵 JP-07 · 1046ms
+    - 🇨🇦 CA-13 · 1061ms
+    - 🇸🇬 SG-12 · 1092ms
+    - 🇭🇰 HK-05 · 1101ms
+    - 🇭🇰 HK-06 · 1199ms
+    - 🇺🇸 US-119 · 1274ms
+    - 🇺🇸 US-120 · 1294ms
+    - 🇺🇸 US-121 · 1313ms
+    - 🇭🇰 HK-07 · 1380ms
+    - 🇺🇸 US-122 · 1527ms
+    - 🇺🇸 US-123 · 1742ms
+    - 🇺🇸 US-124 · 1845ms
 -
   name: ♻️ 自动选择
   type: url-test
@@ -1898,186 +2036,198 @@ proxy-groups:
   tolerance: 50
   lazy: false
   proxies:
-    - 🇺🇸 US-01 · 54ms
-    - 🇺🇸 US-02 · 58ms
-    - 🇺🇸 US-03 · 62ms
-    - 🇺🇸 US-04 · 71ms
-    - 🇺🇸 US-05 · 74ms
-    - 🇺🇸 US-06 · 90ms
-    - 🇺🇸 US-07 · 95ms
-    - 🇨🇦 CA-01 · 98ms
-    - 🇺🇸 US-08 · 105ms
-    - 🇺🇸 US-09 · 108ms
-    - 🇺🇸 US-10 · 110ms
-    - 🇺🇸 US-11 · 111ms
-    - 🇨🇦 CA-02 · 127ms
-    - 🇨🇦 CA-03 · 136ms
-    - 🇺🇸 US-12 · 139ms
-    - 🇺🇸 US-13 · 151ms
-    - 🇨🇦 CA-04 · 154ms
-    - 🇺🇸 US-14 · 159ms
-    - 🇺🇸 US-15 · 159ms
-    - 🇺🇸 US-16 · 162ms
-    - 🇺🇸 US-17 · 163ms
-    - 🇺🇸 US-18 · 163ms
-    - 🇺🇸 US-19 · 164ms
-    - 🇺🇸 US-20 · 165ms
-    - 🇺🇸 US-21 · 167ms
-    - 🇺🇸 US-22 · 169ms
-    - 🇺🇸 US-23 · 172ms
-    - 🇺🇸 US-24 · 176ms
-    - 🇨🇦 CA-05 · 177ms
-    - 🇺🇸 US-25 · 182ms
-    - 🇺🇸 US-26 · 184ms
-    - 🇺🇸 US-27 · 187ms
-    - 🇺🇸 US-28 · 189ms
-    - 🇺🇸 US-29 · 193ms
-    - 🇺🇸 US-30 · 195ms
-    - 🇺🇸 US-31 · 202ms
-    - 🇺🇸 US-32 · 214ms
-    - 🇺🇸 US-33 · 217ms
-    - 🇺🇸 US-34 · 220ms
-    - 🇺🇸 US-35 · 222ms
-    - 🇺🇸 US-36 · 222ms
-    - 🇺🇸 US-37 · 226ms
-    - 🇺🇸 US-38 · 230ms
-    - 🇺🇸 US-39 · 239ms
-    - 🇺🇸 US-40 · 241ms
-    - 🇺🇸 US-41 · 248ms
-    - 🇺🇸 US-42 · 286ms
-    - 🇺🇸 US-43 · 292ms
-    - 🇺🇸 US-44 · 362ms
-    - 🇺🇸 US-45 · 370ms
-    - 🇺🇸 US-46 · 388ms
-    - 🇺🇸 US-47 · 398ms
-    - 🇺🇸 US-48 · 414ms
-    - 🇺🇸 US-49 · 422ms
-    - 🇺🇸 US-50 · 423ms
-    - 🇺🇸 US-51 · 433ms
-    - 🇺🇸 US-52 · 465ms
-    - 🇺🇸 US-53 · 468ms
-    - 🇺🇸 US-54 · 531ms
-    - 🇺🇸 US-55 · 1150ms
-    - 🇺🇸 US-56 · 29ms
-    - 🇺🇸 US-57 · 31ms
-    - 🇺🇸 US-58 · 34ms
-    - 🇺🇸 US-59 · 35ms
-    - 🇺🇸 US-60 · 51ms
-    - 🇺🇸 US-61 · 53ms
-    - 🇺🇸 US-62 · 61ms
-    - 🇺🇸 US-63 · 64ms
-    - 🇨🇦 CA-06 · 79ms
-    - 🇨🇦 CA-07 · 93ms
-    - 🇺🇸 US-64 · 103ms
-    - 🇨🇦 CA-08 · 127ms
-    - 🇺🇸 US-65 · 135ms
-    - 🇺🇸 US-66 · 138ms
-    - 🇺🇸 US-67 · 144ms
-    - 🇨🇦 CA-09 · 147ms
-    - 🇺🇸 US-68 · 153ms
-    - 🇺🇸 US-69 · 153ms
-    - 🇺🇸 US-70 · 157ms
-    - 🇺🇸 US-71 · 175ms
-    - 🇺🇸 US-72 · 179ms
-    - 🇺🇸 US-73 · 191ms
-    - 🇨🇦 CA-10 · 208ms
-    - 🇺🇸 US-74 · 242ms
-    - 🇺🇸 US-75 · 263ms
-    - 🇺🇸 US-76 · 286ms
-    - 🇺🇸 US-77 · 318ms
-    - 🇺🇸 US-78 · 351ms
-    - 🇺🇸 US-79 · 373ms
-    - 🇺🇸 US-80 · 420ms
-    - 🇨🇦 CA-11 · 439ms
-    - 🇺🇸 US-81 · 457ms
-    - 🇺🇸 US-82 · 474ms
-    - 🇺🇸 US-83 · 497ms
-    - 🇺🇸 US-84 · 540ms
-    - 🇨🇦 CA-12 · 561ms
-    - 🇺🇸 US-85 · 570ms
-    - 🇺🇸 US-86 · 632ms
-    - 🇺🇸 US-87 · 656ms
-    - 🇸🇬 SG-01 · 669ms
-    - 🇸🇬 SG-02 · 671ms
-    - 🇸🇬 SG-03 · 674ms
-    - 🇸🇬 SG-04 · 692ms
-    - 🇸🇬 SG-05 · 694ms
-    - 🇰🇷 KR-01 · 715ms
-    - 🇸🇬 SG-06 · 728ms
-    - 🇸🇬 SG-07 · 751ms
-    - 🇯🇵 JP-01 · 753ms
-    - 🇹🇼 TW-01 · 755ms
-    - 🇹🇼 TW-02 · 756ms
-    - 🇹🇼 TW-03 · 762ms
-    - 🇹🇼 TW-04 · 764ms
-    - 🇹🇼 TW-05 · 779ms
-    - 🇹🇼 TW-06 · 782ms
-    - 🇹🇼 TW-07 · 784ms
-    - 🇹🇼 TW-08 · 801ms
-    - 🇺🇸 US-88 · 821ms
-    - 🇺🇸 US-89 · 828ms
-    - 🇭🇰 HK-01 · 832ms
-    - 🇰🇷 KR-02 · 836ms
-    - 🇹🇼 TW-09 · 847ms
-    - 🇰🇷 KR-03 · 872ms
-    - 🇹🇼 TW-10 · 877ms
-    - 🇸🇬 SG-08 · 925ms
-    - 🇰🇷 KR-04 · 927ms
-    - 🇰🇷 KR-05 · 936ms
-    - 🇰🇷 KR-06 · 938ms
-    - 🇺🇸 US-90 · 968ms
-    - 🇹🇼 TW-11 · 1003ms
-    - 🇯🇵 JP-02 · 1080ms
-    - 🇭🇰 HK-02 · 1087ms
-    - 🇯🇵 JP-03 · 1136ms
-    - 🇭🇰 HK-03 · 1149ms
-    - 🇺🇸 US-91 · 1178ms
-    - 🇭🇰 HK-04 · 1341ms
-    - 🇭🇰 HK-05 · 1363ms
-    - 🇨🇦 CA-13 · 1499ms
-    - 🇺🇸 US-92 · 1505ms
-    - 🇸🇬 SG-09 · 1539ms
-    - 🇺🇸 US-93 · 1548ms
-    - 🇺🇸 US-94 · 1566ms
-    - 🇸🇬 SG-10 · 1568ms
-    - 🇺🇸 US-95 · 1568ms
-    - 🇺🇸 US-96 · 1584ms
-    - 🇺🇸 US-97 · 1587ms
-    - 🇸🇬 SG-11 · 1590ms
-    - 🇺🇸 US-98 · 1662ms
-    - 🇭🇰 HK-06 · 1689ms
-    - 🇹🇼 TW-12 · 1843ms
-    - 🇺🇸 US-99 · 1951ms
-    - 🇺🇸 US-100 · 2095ms
-    - 🇸🇬 SG-12 · 2168ms
-    - 🇨🇦 CA-14 · 2283ms
-    - 🇺🇸 US-101 · 2325ms
+    - 🇺🇸 US-01 · 59ms
+    - 🇺🇸 US-02 · 64ms
+    - 🇺🇸 US-03 · 76ms
+    - 🇺🇸 US-04 · 94ms
+    - 🇺🇸 US-05 · 98ms
+    - 🇺🇸 US-06 · 107ms
+    - 🇺🇸 US-07 · 107ms
+    - 🇺🇸 US-08 · 108ms
+    - 🇨🇦 CA-01 · 109ms
+    - 🇺🇸 US-09 · 132ms
+    - 🇺🇸 US-10 · 138ms
+    - 🇨🇦 CA-02 · 139ms
+    - 🇺🇸 US-11 · 160ms
+    - 🇺🇸 US-12 · 171ms
+    - 🇺🇸 US-13 · 181ms
+    - 🇺🇸 US-14 · 187ms
+    - 🇺🇸 US-15 · 192ms
+    - 🇺🇸 US-16 · 194ms
+    - 🇺🇸 US-17 · 195ms
+    - 🇺🇸 US-18 · 196ms
+    - 🇺🇸 US-19 · 196ms
+    - 🇺🇸 US-20 · 198ms
+    - 🇺🇸 US-21 · 199ms
+    - 🇺🇸 US-22 · 202ms
+    - 🇺🇸 US-23 · 202ms
+    - 🇺🇸 US-24 · 205ms
+    - 🇺🇸 US-25 · 206ms
+    - 🇺🇸 US-26 · 209ms
+    - 🇺🇸 US-27 · 211ms
+    - 🇺🇸 US-28 · 214ms
+    - 🇺🇸 US-29 · 224ms
+    - 🇺🇸 US-30 · 225ms
+    - 🇺🇸 US-31 · 228ms
+    - 🇺🇸 US-32 · 234ms
+    - 🇺🇸 US-33 · 235ms
+    - 🇺🇸 US-34 · 238ms
+    - 🇺🇸 US-35 · 240ms
+    - 🇺🇸 US-36 · 244ms
+    - 🇺🇸 US-37 · 249ms
+    - 🇺🇸 US-38 · 250ms
+    - 🇺🇸 US-39 · 251ms
+    - 🇨🇦 CA-03 · 252ms
+    - 🇺🇸 US-40 · 254ms
+    - 🇺🇸 US-41 · 262ms
+    - 🇺🇸 US-42 · 264ms
+    - 🇺🇸 US-43 · 268ms
+    - 🇨🇦 CA-04 · 274ms
+    - 🇺🇸 US-44 · 277ms
+    - 🇺🇸 US-45 · 278ms
+    - 🇺🇸 US-46 · 285ms
+    - 🇺🇸 US-47 · 286ms
+    - 🇺🇸 US-48 · 289ms
+    - 🇺🇸 US-49 · 301ms
+    - 🇺🇸 US-50 · 317ms
+    - 🇨🇦 CA-05 · 359ms
+    - 🇺🇸 US-51 · 396ms
+    - 🇺🇸 US-52 · 1069ms
+    - 🇺🇸 US-53 · 53ms
+    - 🇺🇸 US-54 · 58ms
+    - 🇺🇸 US-55 · 77ms
+    - 🇨🇦 CA-06 · 80ms
+    - 🇺🇸 US-56 · 85ms
+    - 🇺🇸 US-57 · 129ms
+    - 🇺🇸 US-58 · 129ms
+    - 🇨🇦 CA-07 · 137ms
+    - 🇺🇸 US-59 · 138ms
+    - 🇺🇸 US-60 · 148ms
+    - 🇺🇸 US-61 · 152ms
+    - 🇺🇸 US-62 · 154ms
+    - 🇺🇸 US-63 · 165ms
+    - 🇺🇸 US-64 · 165ms
+    - 🇺🇸 US-65 · 172ms
+    - 🇺🇸 US-66 · 178ms
+    - 🇺🇸 US-67 · 187ms
+    - 🇺🇸 US-68 · 190ms
+    - 🇺🇸 US-69 · 196ms
+    - 🇺🇸 US-70 · 201ms
+    - 🇺🇸 US-71 · 202ms
+    - 🇺🇸 US-72 · 212ms
+    - 🇺🇸 US-73 · 216ms
+    - 🇺🇸 US-74 · 226ms
+    - 🇺🇸 US-75 · 228ms
+    - 🇨🇦 CA-08 · 231ms
+    - 🇨🇦 CA-09 · 242ms
+    - 🇺🇸 US-76 · 250ms
+    - 🇺🇸 US-77 · 257ms
+    - 🇺🇸 US-78 · 258ms
+    - 🇺🇸 US-79 · 266ms
+    - 🇨🇦 CA-10 · 267ms
+    - 🇺🇸 US-80 · 267ms
+    - 🇺🇸 US-81 · 267ms
+    - 🇺🇸 US-82 · 268ms
+    - 🇺🇸 US-83 · 269ms
+    - 🇺🇸 US-84 · 281ms
+    - 🇺🇸 US-85 · 282ms
+    - 🇺🇸 US-86 · 284ms
+    - 🇺🇸 US-87 · 294ms
+    - 🇺🇸 US-88 · 314ms
+    - 🇺🇸 US-89 · 315ms
+    - 🇺🇸 US-90 · 317ms
+    - 🇺🇸 US-91 · 326ms
+    - 🇺🇸 US-92 · 328ms
+    - 🇺🇸 US-93 · 330ms
+    - 🇺🇸 US-94 · 331ms
+    - 🇺🇸 US-95 · 332ms
+    - 🇺🇸 US-96 · 333ms
+    - 🇺🇸 US-97 · 337ms
+    - 🇺🇸 US-98 · 357ms
+    - 🇯🇵 JP-01 · 360ms
+    - 🇺🇸 US-99 · 386ms
+    - 🇯🇵 JP-02 · 415ms
+    - 🇯🇵 JP-03 · 417ms
+    - 🇺🇸 US-100 · 469ms
+    - 🇯🇵 JP-04 · 492ms
+    - 🇭🇰 HK-01 · 495ms
+    - 🇸🇬 SG-01 · 499ms
+    - 🇸🇬 SG-02 · 517ms
+    - 🇺🇸 US-101 · 520ms
+    - 🇸🇬 SG-03 · 525ms
+    - 🇸🇬 SG-04 · 525ms
+    - 🇺🇸 US-102 · 530ms
+    - 🇰🇷 KR-01 · 572ms
+    - 🇯🇵 JP-05 · 580ms
+    - 🇸🇬 SG-05 · 602ms
+    - 🇭🇰 HK-02 · 622ms
+    - 🇺🇸 US-103 · 634ms
+    - 🇸🇬 SG-06 · 670ms
+    - 🇭🇰 HK-03 · 674ms
+    - 🇺🇸 US-104 · 680ms
+    - 🇸🇬 SG-07 · 688ms
+    - 🇺🇸 US-105 · 690ms
+    - 🇺🇸 US-106 · 691ms
+    - 🇺🇸 US-107 · 695ms
+    - 🇸🇬 SG-08 · 698ms
+    - 🇹🇼 TW-01 · 701ms
+    - 🇺🇸 US-108 · 725ms
+    - 🇸🇬 SG-09 · 742ms
+    - 🇰🇷 KR-02 · 756ms
+    - 🇺🇸 US-109 · 762ms
+    - 🇺🇸 US-110 · 768ms
+    - 🇸🇬 SG-10 · 774ms
+    - 🇺🇸 US-111 · 784ms
+    - 🇺🇸 US-112 · 821ms
+    - 🇸🇬 SG-11 · 834ms
+    - 🇨🇦 CA-11 · 849ms
+    - 🇺🇸 US-113 · 859ms
+    - 🇺🇸 US-114 · 860ms
+    - 🇺🇸 US-115 · 894ms
+    - 🇺🇸 US-116 · 903ms
+    - 🇯🇵 JP-06 · 927ms
+    - 🇺🇸 US-117 · 945ms
+    - 🇨🇦 CA-12 · 969ms
+    - 🇭🇰 HK-04 · 1026ms
+    - 🇺🇸 US-118 · 1038ms
+    - 🇯🇵 JP-07 · 1046ms
+    - 🇨🇦 CA-13 · 1061ms
+    - 🇸🇬 SG-12 · 1092ms
+    - 🇭🇰 HK-05 · 1101ms
+    - 🇭🇰 HK-06 · 1199ms
+    - 🇺🇸 US-119 · 1274ms
+    - 🇺🇸 US-120 · 1294ms
+    - 🇺🇸 US-121 · 1313ms
+    - 🇭🇰 HK-07 · 1380ms
+    - 🇺🇸 US-122 · 1527ms
+    - 🇺🇸 US-123 · 1742ms
+    - 🇺🇸 US-124 · 1845ms
 -
   name: 🔯 故障转移
   type: fallback
   url: "https://www.gstatic.com/generate_204"
   interval: 300
   proxies:
-    - 🇺🇸 US-01 · 54ms
-    - 🇺🇸 US-02 · 58ms
-    - 🇺🇸 US-03 · 62ms
-    - 🇺🇸 US-04 · 71ms
-    - 🇺🇸 US-05 · 74ms
-    - 🇺🇸 US-06 · 90ms
-    - 🇺🇸 US-07 · 95ms
-    - 🇨🇦 CA-01 · 98ms
-    - 🇺🇸 US-08 · 105ms
-    - 🇺🇸 US-09 · 108ms
-    - 🇺🇸 US-10 · 110ms
-    - 🇺🇸 US-11 · 111ms
-    - 🇨🇦 CA-02 · 127ms
-    - 🇨🇦 CA-03 · 136ms
-    - 🇺🇸 US-12 · 139ms
-    - 🇺🇸 US-13 · 151ms
-    - 🇨🇦 CA-04 · 154ms
-    - 🇺🇸 US-14 · 159ms
-    - 🇺🇸 US-15 · 159ms
-    - 🇺🇸 US-16 · 162ms
+    - 🇺🇸 US-01 · 59ms
+    - 🇺🇸 US-02 · 64ms
+    - 🇺🇸 US-03 · 76ms
+    - 🇺🇸 US-04 · 94ms
+    - 🇺🇸 US-05 · 98ms
+    - 🇺🇸 US-06 · 107ms
+    - 🇺🇸 US-07 · 107ms
+    - 🇺🇸 US-08 · 108ms
+    - 🇨🇦 CA-01 · 109ms
+    - 🇺🇸 US-09 · 132ms
+    - 🇺🇸 US-10 · 138ms
+    - 🇨🇦 CA-02 · 139ms
+    - 🇺🇸 US-11 · 160ms
+    - 🇺🇸 US-12 · 171ms
+    - 🇺🇸 US-13 · 181ms
+    - 🇺🇸 US-14 · 187ms
+    - 🇺🇸 US-15 · 192ms
+    - 🇺🇸 US-16 · 194ms
+    - 🇺🇸 US-17 · 195ms
+    - 🇺🇸 US-18 · 196ms
 -
   name: 🇭🇰 香港
   type: url-test
@@ -2085,12 +2235,13 @@ proxy-groups:
   interval: 300
   tolerance: 50
   proxies:
-    - 🇭🇰 HK-01 · 832ms
-    - 🇭🇰 HK-02 · 1087ms
-    - 🇭🇰 HK-03 · 1149ms
-    - 🇭🇰 HK-04 · 1341ms
-    - 🇭🇰 HK-05 · 1363ms
-    - 🇭🇰 HK-06 · 1689ms
+    - 🇭🇰 HK-01 · 495ms
+    - 🇭🇰 HK-02 · 622ms
+    - 🇭🇰 HK-03 · 674ms
+    - 🇭🇰 HK-04 · 1026ms
+    - 🇭🇰 HK-05 · 1101ms
+    - 🇭🇰 HK-06 · 1199ms
+    - 🇭🇰 HK-07 · 1380ms
 -
   name: 🇹🇼 台湾
   type: url-test
@@ -2098,18 +2249,7 @@ proxy-groups:
   interval: 300
   tolerance: 50
   proxies:
-    - 🇹🇼 TW-01 · 755ms
-    - 🇹🇼 TW-02 · 756ms
-    - 🇹🇼 TW-03 · 762ms
-    - 🇹🇼 TW-04 · 764ms
-    - 🇹🇼 TW-05 · 779ms
-    - 🇹🇼 TW-06 · 782ms
-    - 🇹🇼 TW-07 · 784ms
-    - 🇹🇼 TW-08 · 801ms
-    - 🇹🇼 TW-09 · 847ms
-    - 🇹🇼 TW-10 · 877ms
-    - 🇹🇼 TW-11 · 1003ms
-    - 🇹🇼 TW-12 · 1843ms
+    - 🇹🇼 TW-01 · 701ms
 -
   name: 🇯🇵 日本
   type: url-test
@@ -2117,9 +2257,13 @@ proxy-groups:
   interval: 300
   tolerance: 50
   proxies:
-    - 🇯🇵 JP-01 · 753ms
-    - 🇯🇵 JP-02 · 1080ms
-    - 🇯🇵 JP-03 · 1136ms
+    - 🇯🇵 JP-01 · 360ms
+    - 🇯🇵 JP-02 · 415ms
+    - 🇯🇵 JP-03 · 417ms
+    - 🇯🇵 JP-04 · 492ms
+    - 🇯🇵 JP-05 · 580ms
+    - 🇯🇵 JP-06 · 927ms
+    - 🇯🇵 JP-07 · 1046ms
 -
   name: 🇸🇬 新加坡
   type: url-test
@@ -2127,18 +2271,18 @@ proxy-groups:
   interval: 300
   tolerance: 50
   proxies:
-    - 🇸🇬 SG-01 · 669ms
-    - 🇸🇬 SG-02 · 671ms
-    - 🇸🇬 SG-03 · 674ms
-    - 🇸🇬 SG-04 · 692ms
-    - 🇸🇬 SG-05 · 694ms
-    - 🇸🇬 SG-06 · 728ms
-    - 🇸🇬 SG-07 · 751ms
-    - 🇸🇬 SG-08 · 925ms
-    - 🇸🇬 SG-09 · 1539ms
-    - 🇸🇬 SG-10 · 1568ms
-    - 🇸🇬 SG-11 · 1590ms
-    - 🇸🇬 SG-12 · 2168ms
+    - 🇸🇬 SG-01 · 499ms
+    - 🇸🇬 SG-02 · 517ms
+    - 🇸🇬 SG-03 · 525ms
+    - 🇸🇬 SG-04 · 525ms
+    - 🇸🇬 SG-05 · 602ms
+    - 🇸🇬 SG-06 · 670ms
+    - 🇸🇬 SG-07 · 688ms
+    - 🇸🇬 SG-08 · 698ms
+    - 🇸🇬 SG-09 · 742ms
+    - 🇸🇬 SG-10 · 774ms
+    - 🇸🇬 SG-11 · 834ms
+    - 🇸🇬 SG-12 · 1092ms
 -
   name: 🇺🇸 美国
   type: url-test
@@ -2146,107 +2290,130 @@ proxy-groups:
   interval: 300
   tolerance: 50
   proxies:
-    - 🇺🇸 US-01 · 54ms
-    - 🇺🇸 US-02 · 58ms
-    - 🇺🇸 US-03 · 62ms
-    - 🇺🇸 US-04 · 71ms
-    - 🇺🇸 US-05 · 74ms
-    - 🇺🇸 US-06 · 90ms
-    - 🇺🇸 US-07 · 95ms
-    - 🇺🇸 US-08 · 105ms
-    - 🇺🇸 US-09 · 108ms
-    - 🇺🇸 US-10 · 110ms
-    - 🇺🇸 US-11 · 111ms
-    - 🇺🇸 US-12 · 139ms
-    - 🇺🇸 US-13 · 151ms
-    - 🇺🇸 US-14 · 159ms
-    - 🇺🇸 US-15 · 159ms
-    - 🇺🇸 US-16 · 162ms
-    - 🇺🇸 US-17 · 163ms
-    - 🇺🇸 US-18 · 163ms
-    - 🇺🇸 US-19 · 164ms
-    - 🇺🇸 US-20 · 165ms
-    - 🇺🇸 US-21 · 167ms
-    - 🇺🇸 US-22 · 169ms
-    - 🇺🇸 US-23 · 172ms
-    - 🇺🇸 US-24 · 176ms
-    - 🇺🇸 US-25 · 182ms
-    - 🇺🇸 US-26 · 184ms
-    - 🇺🇸 US-27 · 187ms
-    - 🇺🇸 US-28 · 189ms
-    - 🇺🇸 US-29 · 193ms
-    - 🇺🇸 US-30 · 195ms
-    - 🇺🇸 US-31 · 202ms
-    - 🇺🇸 US-32 · 214ms
-    - 🇺🇸 US-33 · 217ms
-    - 🇺🇸 US-34 · 220ms
-    - 🇺🇸 US-35 · 222ms
-    - 🇺🇸 US-36 · 222ms
-    - 🇺🇸 US-37 · 226ms
-    - 🇺🇸 US-38 · 230ms
-    - 🇺🇸 US-39 · 239ms
-    - 🇺🇸 US-40 · 241ms
-    - 🇺🇸 US-41 · 248ms
-    - 🇺🇸 US-42 · 286ms
-    - 🇺🇸 US-43 · 292ms
-    - 🇺🇸 US-44 · 362ms
-    - 🇺🇸 US-45 · 370ms
-    - 🇺🇸 US-46 · 388ms
-    - 🇺🇸 US-47 · 398ms
-    - 🇺🇸 US-48 · 414ms
-    - 🇺🇸 US-49 · 422ms
-    - 🇺🇸 US-50 · 423ms
-    - 🇺🇸 US-51 · 433ms
-    - 🇺🇸 US-52 · 465ms
-    - 🇺🇸 US-53 · 468ms
-    - 🇺🇸 US-54 · 531ms
-    - 🇺🇸 US-55 · 1150ms
-    - 🇺🇸 US-56 · 29ms
-    - 🇺🇸 US-57 · 31ms
-    - 🇺🇸 US-58 · 34ms
-    - 🇺🇸 US-59 · 35ms
-    - 🇺🇸 US-60 · 51ms
-    - 🇺🇸 US-61 · 53ms
-    - 🇺🇸 US-62 · 61ms
-    - 🇺🇸 US-63 · 64ms
-    - 🇺🇸 US-64 · 103ms
-    - 🇺🇸 US-65 · 135ms
-    - 🇺🇸 US-66 · 138ms
-    - 🇺🇸 US-67 · 144ms
-    - 🇺🇸 US-68 · 153ms
-    - 🇺🇸 US-69 · 153ms
-    - 🇺🇸 US-70 · 157ms
-    - 🇺🇸 US-71 · 175ms
-    - 🇺🇸 US-72 · 179ms
-    - 🇺🇸 US-73 · 191ms
-    - 🇺🇸 US-74 · 242ms
-    - 🇺🇸 US-75 · 263ms
-    - 🇺🇸 US-76 · 286ms
-    - 🇺🇸 US-77 · 318ms
-    - 🇺🇸 US-78 · 351ms
-    - 🇺🇸 US-79 · 373ms
-    - 🇺🇸 US-80 · 420ms
-    - 🇺🇸 US-81 · 457ms
-    - 🇺🇸 US-82 · 474ms
-    - 🇺🇸 US-83 · 497ms
-    - 🇺🇸 US-84 · 540ms
-    - 🇺🇸 US-85 · 570ms
-    - 🇺🇸 US-86 · 632ms
-    - 🇺🇸 US-87 · 656ms
-    - 🇺🇸 US-88 · 821ms
-    - 🇺🇸 US-89 · 828ms
-    - 🇺🇸 US-90 · 968ms
-    - 🇺🇸 US-91 · 1178ms
-    - 🇺🇸 US-92 · 1505ms
-    - 🇺🇸 US-93 · 1548ms
-    - 🇺🇸 US-94 · 1566ms
-    - 🇺🇸 US-95 · 1568ms
-    - 🇺🇸 US-96 · 1584ms
-    - 🇺🇸 US-97 · 1587ms
-    - 🇺🇸 US-98 · 1662ms
-    - 🇺🇸 US-99 · 1951ms
-    - 🇺🇸 US-100 · 2095ms
-    - 🇺🇸 US-101 · 2325ms
+    - 🇺🇸 US-01 · 59ms
+    - 🇺🇸 US-02 · 64ms
+    - 🇺🇸 US-03 · 76ms
+    - 🇺🇸 US-04 · 94ms
+    - 🇺🇸 US-05 · 98ms
+    - 🇺🇸 US-06 · 107ms
+    - 🇺🇸 US-07 · 107ms
+    - 🇺🇸 US-08 · 108ms
+    - 🇺🇸 US-09 · 132ms
+    - 🇺🇸 US-10 · 138ms
+    - 🇺🇸 US-11 · 160ms
+    - 🇺🇸 US-12 · 171ms
+    - 🇺🇸 US-13 · 181ms
+    - 🇺🇸 US-14 · 187ms
+    - 🇺🇸 US-15 · 192ms
+    - 🇺🇸 US-16 · 194ms
+    - 🇺🇸 US-17 · 195ms
+    - 🇺🇸 US-18 · 196ms
+    - 🇺🇸 US-19 · 196ms
+    - 🇺🇸 US-20 · 198ms
+    - 🇺🇸 US-21 · 199ms
+    - 🇺🇸 US-22 · 202ms
+    - 🇺🇸 US-23 · 202ms
+    - 🇺🇸 US-24 · 205ms
+    - 🇺🇸 US-25 · 206ms
+    - 🇺🇸 US-26 · 209ms
+    - 🇺🇸 US-27 · 211ms
+    - 🇺🇸 US-28 · 214ms
+    - 🇺🇸 US-29 · 224ms
+    - 🇺🇸 US-30 · 225ms
+    - 🇺🇸 US-31 · 228ms
+    - 🇺🇸 US-32 · 234ms
+    - 🇺🇸 US-33 · 235ms
+    - 🇺🇸 US-34 · 238ms
+    - 🇺🇸 US-35 · 240ms
+    - 🇺🇸 US-36 · 244ms
+    - 🇺🇸 US-37 · 249ms
+    - 🇺🇸 US-38 · 250ms
+    - 🇺🇸 US-39 · 251ms
+    - 🇺🇸 US-40 · 254ms
+    - 🇺🇸 US-41 · 262ms
+    - 🇺🇸 US-42 · 264ms
+    - 🇺🇸 US-43 · 268ms
+    - 🇺🇸 US-44 · 277ms
+    - 🇺🇸 US-45 · 278ms
+    - 🇺🇸 US-46 · 285ms
+    - 🇺🇸 US-47 · 286ms
+    - 🇺🇸 US-48 · 289ms
+    - 🇺🇸 US-49 · 301ms
+    - 🇺🇸 US-50 · 317ms
+    - 🇺🇸 US-51 · 396ms
+    - 🇺🇸 US-52 · 1069ms
+    - 🇺🇸 US-53 · 53ms
+    - 🇺🇸 US-54 · 58ms
+    - 🇺🇸 US-55 · 77ms
+    - 🇺🇸 US-56 · 85ms
+    - 🇺🇸 US-57 · 129ms
+    - 🇺🇸 US-58 · 129ms
+    - 🇺🇸 US-59 · 138ms
+    - 🇺🇸 US-60 · 148ms
+    - 🇺🇸 US-61 · 152ms
+    - 🇺🇸 US-62 · 154ms
+    - 🇺🇸 US-63 · 165ms
+    - 🇺🇸 US-64 · 165ms
+    - 🇺🇸 US-65 · 172ms
+    - 🇺🇸 US-66 · 178ms
+    - 🇺🇸 US-67 · 187ms
+    - 🇺🇸 US-68 · 190ms
+    - 🇺🇸 US-69 · 196ms
+    - 🇺🇸 US-70 · 201ms
+    - 🇺🇸 US-71 · 202ms
+    - 🇺🇸 US-72 · 212ms
+    - 🇺🇸 US-73 · 216ms
+    - 🇺🇸 US-74 · 226ms
+    - 🇺🇸 US-75 · 228ms
+    - 🇺🇸 US-76 · 250ms
+    - 🇺🇸 US-77 · 257ms
+    - 🇺🇸 US-78 · 258ms
+    - 🇺🇸 US-79 · 266ms
+    - 🇺🇸 US-80 · 267ms
+    - 🇺🇸 US-81 · 267ms
+    - 🇺🇸 US-82 · 268ms
+    - 🇺🇸 US-83 · 269ms
+    - 🇺🇸 US-84 · 281ms
+    - 🇺🇸 US-85 · 282ms
+    - 🇺🇸 US-86 · 284ms
+    - 🇺🇸 US-87 · 294ms
+    - 🇺🇸 US-88 · 314ms
+    - 🇺🇸 US-89 · 315ms
+    - 🇺🇸 US-90 · 317ms
+    - 🇺🇸 US-91 · 326ms
+    - 🇺🇸 US-92 · 328ms
+    - 🇺🇸 US-93 · 330ms
+    - 🇺🇸 US-94 · 331ms
+    - 🇺🇸 US-95 · 332ms
+    - 🇺🇸 US-96 · 333ms
+    - 🇺🇸 US-97 · 337ms
+    - 🇺🇸 US-98 · 357ms
+    - 🇺🇸 US-99 · 386ms
+    - 🇺🇸 US-100 · 469ms
+    - 🇺🇸 US-101 · 520ms
+    - 🇺🇸 US-102 · 530ms
+    - 🇺🇸 US-103 · 634ms
+    - 🇺🇸 US-104 · 680ms
+    - 🇺🇸 US-105 · 690ms
+    - 🇺🇸 US-106 · 691ms
+    - 🇺🇸 US-107 · 695ms
+    - 🇺🇸 US-108 · 725ms
+    - 🇺🇸 US-109 · 762ms
+    - 🇺🇸 US-110 · 768ms
+    - 🇺🇸 US-111 · 784ms
+    - 🇺🇸 US-112 · 821ms
+    - 🇺🇸 US-113 · 859ms
+    - 🇺🇸 US-114 · 860ms
+    - 🇺🇸 US-115 · 894ms
+    - 🇺🇸 US-116 · 903ms
+    - 🇺🇸 US-117 · 945ms
+    - 🇺🇸 US-118 · 1038ms
+    - 🇺🇸 US-119 · 1274ms
+    - 🇺🇸 US-120 · 1294ms
+    - 🇺🇸 US-121 · 1313ms
+    - 🇺🇸 US-122 · 1527ms
+    - 🇺🇸 US-123 · 1742ms
+    - 🇺🇸 US-124 · 1845ms
 -
   name: 🇰🇷 韩国
   type: url-test
@@ -2254,12 +2421,8 @@ proxy-groups:
   interval: 300
   tolerance: 50
   proxies:
-    - 🇰🇷 KR-01 · 715ms
-    - 🇰🇷 KR-02 · 836ms
-    - 🇰🇷 KR-03 · 872ms
-    - 🇰🇷 KR-04 · 927ms
-    - 🇰🇷 KR-05 · 936ms
-    - 🇰🇷 KR-06 · 938ms
+    - 🇰🇷 KR-01 · 572ms
+    - 🇰🇷 KR-02 · 756ms
 -
   name: 🌍 其他
   type: url-test
@@ -2267,20 +2430,19 @@ proxy-groups:
   interval: 300
   tolerance: 50
   proxies:
-    - 🇨🇦 CA-01 · 98ms
-    - 🇨🇦 CA-02 · 127ms
-    - 🇨🇦 CA-03 · 136ms
-    - 🇨🇦 CA-04 · 154ms
-    - 🇨🇦 CA-05 · 177ms
-    - 🇨🇦 CA-06 · 79ms
-    - 🇨🇦 CA-07 · 93ms
-    - 🇨🇦 CA-08 · 127ms
-    - 🇨🇦 CA-09 · 147ms
-    - 🇨🇦 CA-10 · 208ms
-    - 🇨🇦 CA-11 · 439ms
-    - 🇨🇦 CA-12 · 561ms
-    - 🇨🇦 CA-13 · 1499ms
-    - 🇨🇦 CA-14 · 2283ms
+    - 🇨🇦 CA-01 · 109ms
+    - 🇨🇦 CA-02 · 139ms
+    - 🇨🇦 CA-03 · 252ms
+    - 🇨🇦 CA-04 · 274ms
+    - 🇨🇦 CA-05 · 359ms
+    - 🇨🇦 CA-06 · 80ms
+    - 🇨🇦 CA-07 · 137ms
+    - 🇨🇦 CA-08 · 231ms
+    - 🇨🇦 CA-09 · 242ms
+    - 🇨🇦 CA-10 · 267ms
+    - 🇨🇦 CA-11 · 849ms
+    - 🇨🇦 CA-12 · 969ms
+    - 🇨🇦 CA-13 · 1061ms
 -
   name: 🎯 全球直连
   type: select
