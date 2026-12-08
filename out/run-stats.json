@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-07 02:42:37 +0000",
-  "candidates": 3907,
-  "prefilter_alive": 484,
-  "verified_both_ok": 170,
-  "verified_dead": 29,
+  "generated_at": "2026-12-08 07:12:32 +0000",
+  "candidates": 3839,
+  "prefilter_alive": 421,
+  "verified_both_ok": 117,
+  "verified_dead": 45,
   "carry_loaded": 60,
   "cn_probe": {
     "enabled": false,
@@ -17,5 +17,5 @@
     "gate_ms": 120
   },
   "coverage": null,
-  "final": 166
+  "final": 115
 }
